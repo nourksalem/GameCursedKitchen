@@ -8,7 +8,7 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
   - 
@@ -44,15 +44,18 @@ TagManager:
   - name: BackGround
     uniqueID: 393799501
     locked: 0
-  - name: ForeGround
+  - name: Ground
     uniqueID: 2548250385
+    locked: 0
+  - name: Props
+    uniqueID: 2449935123
     locked: 0
   - name: Lake
     uniqueID: 3475326961
     locked: 0
-  - name: Object
+  - name: Items
     uniqueID: 945749011
     locked: 0
-  - name: New Layer 5
-    uniqueID: 2449935123
+  - name: Characters
+    uniqueID: 70998121
     locked: 0
