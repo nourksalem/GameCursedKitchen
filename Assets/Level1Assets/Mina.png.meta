@@ -109,9 +109,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1045
-        width: 209
-        height: 209
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -129,10 +129,10 @@ TextureImporter:
       name: Mina_1
       rect:
         serializedVersion: 2
-        x: 209
-        y: 1045
-        width: 209
-        height: 209
+        x: 210
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -150,10 +150,10 @@ TextureImporter:
       name: Mina_2
       rect:
         serializedVersion: 2
-        x: 418
-        y: 1045
-        width: 209
-        height: 209
+        x: 420
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: Mina_3
       rect:
         serializedVersion: 2
-        x: 627
-        y: 1045
-        width: 209
-        height: 209
+        x: 630
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -192,10 +192,10 @@ TextureImporter:
       name: Mina_4
       rect:
         serializedVersion: 2
-        x: 836
-        y: 1045
-        width: 209
-        height: 209
+        x: 840
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -213,10 +213,10 @@ TextureImporter:
       name: Mina_5
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 1045
-        width: 209
-        height: 209
+        x: 1050
+        y: 630
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -235,9 +235,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 836
-        width: 209
-        height: 209
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,10 +255,10 @@ TextureImporter:
       name: Mina_7
       rect:
         serializedVersion: 2
-        x: 209
-        y: 836
-        width: 209
-        height: 209
+        x: 210
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -276,10 +276,10 @@ TextureImporter:
       name: Mina_8
       rect:
         serializedVersion: 2
-        x: 418
-        y: 836
-        width: 209
-        height: 209
+        x: 420
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -297,10 +297,10 @@ TextureImporter:
       name: Mina_9
       rect:
         serializedVersion: 2
-        x: 627
-        y: 836
-        width: 209
-        height: 209
+        x: 630
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -318,10 +318,10 @@ TextureImporter:
       name: Mina_10
       rect:
         serializedVersion: 2
-        x: 836
-        y: 836
-        width: 209
-        height: 209
+        x: 840
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -339,10 +339,10 @@ TextureImporter:
       name: Mina_11
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 836
-        width: 209
-        height: 209
+        x: 1050
+        y: 420
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -361,9 +361,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 627
-        width: 209
-        height: 209
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -381,10 +381,10 @@ TextureImporter:
       name: Mina_13
       rect:
         serializedVersion: 2
-        x: 209
-        y: 627
-        width: 209
-        height: 209
+        x: 210
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -402,10 +402,10 @@ TextureImporter:
       name: Mina_14
       rect:
         serializedVersion: 2
-        x: 418
-        y: 627
-        width: 209
-        height: 209
+        x: 420
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -423,10 +423,10 @@ TextureImporter:
       name: Mina_15
       rect:
         serializedVersion: 2
-        x: 627
-        y: 627
-        width: 209
-        height: 209
+        x: 630
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -444,10 +444,10 @@ TextureImporter:
       name: Mina_16
       rect:
         serializedVersion: 2
-        x: 836
-        y: 627
-        width: 209
-        height: 209
+        x: 840
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -465,10 +465,10 @@ TextureImporter:
       name: Mina_17
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 627
-        width: 209
-        height: 209
+        x: 1050
+        y: 210
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -487,9 +487,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 418
-        width: 209
-        height: 209
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -507,10 +507,10 @@ TextureImporter:
       name: Mina_19
       rect:
         serializedVersion: 2
-        x: 209
-        y: 418
-        width: 209
-        height: 209
+        x: 210
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -528,10 +528,10 @@ TextureImporter:
       name: Mina_20
       rect:
         serializedVersion: 2
-        x: 418
-        y: 418
-        width: 209
-        height: 209
+        x: 420
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -549,10 +549,10 @@ TextureImporter:
       name: Mina_21
       rect:
         serializedVersion: 2
-        x: 627
-        y: 418
-        width: 209
-        height: 209
+        x: 630
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -570,10 +570,10 @@ TextureImporter:
       name: Mina_22
       rect:
         serializedVersion: 2
-        x: 836
-        y: 418
-        width: 209
-        height: 209
+        x: 840
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -591,10 +591,10 @@ TextureImporter:
       name: Mina_23
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 418
-        width: 209
-        height: 209
+        x: 1050
+        y: 0
+        width: 210
+        height: 210
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -604,258 +604,6 @@ TextureImporter:
       bones: []
       spriteID: 02a9d7cef674a4b40b5b26620131b67e
       internalID: -263977337
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_24
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3fa028f106d124f9ea179c9577c26e85
-      internalID: 17644502
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_25
-      rect:
-        serializedVersion: 2
-        x: 209
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3ced8fbca930749179bdeffd59bf18ee
-      internalID: -1274766109
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_26
-      rect:
-        serializedVersion: 2
-        x: 418
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 57d735a347bc3460984cf8bf4b641371
-      internalID: -1579709156
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_27
-      rect:
-        serializedVersion: 2
-        x: 627
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: cbd08c44d2b4b4f7894c227ea5f2a7b3
-      internalID: -558756501
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_28
-      rect:
-        serializedVersion: 2
-        x: 836
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: cf55fc56078ae4212a0e9bc3761498f7
-      internalID: -780729295
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_29
-      rect:
-        serializedVersion: 2
-        x: 1045
-        y: 209
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 27629429bd80543afbbf6400c3ae2b2b
-      internalID: 806268742
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_30
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 389b00a7e10494cdba935f88a775e02d
-      internalID: 947972876
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_31
-      rect:
-        serializedVersion: 2
-        x: 209
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 111edefc93da14a1184fba05b07d7b6b
-      internalID: -864597222
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_32
-      rect:
-        serializedVersion: 2
-        x: 418
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e810724873aca4cf6b88d578ac6798e5
-      internalID: -952308299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_33
-      rect:
-        serializedVersion: 2
-        x: 627
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 739d99de7c36e47cc947d115603494bf
-      internalID: 1950894982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_34
-      rect:
-        serializedVersion: 2
-        x: 836
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8a736a3203e8c41018d951879c4b862d
-      internalID: -1838813364
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mina_35
-      rect:
-        serializedVersion: 2
-        x: 1045
-        y: 0
-        width: 209
-        height: 209
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 04938e559de2d414b9bd0bdbd3f276a1
-      internalID: 1372436347
       vertices: []
       indices: 
       edges: []
@@ -873,14 +621,9 @@ TextureImporter:
     nameFileIdTable:
       Mina_9: 1583424722
       Mina_10: -979975584
-      Mina_30: 947972876
       Mina_3: -1034391934
-      Mina_32: -952308299
-      Mina_33: 1950894982
       Mina_17: -1132971493
-      Mina_29: 806268742
       Mina_0: -1584195357
-      Mina_25: -1274766109
       Mina_21: 48437625
       Mina_8: -87129429
       Mina_12: 2023540324
@@ -894,16 +637,9 @@ TextureImporter:
       Mina_23: -263977337
       Mina_7: 1925126425
       Mina_18: 940311304
-      Mina_27: -558756501
       Mina_4: -2026605043
-      Mina_26: -1579709156
-      Mina_35: 1372436347
       Mina_14: -301613651
-      Mina_34: -1838813364
-      Mina_28: -780729295
       Mina_13: 1454558971
-      Mina_31: -864597222
-      Mina_24: 17644502
       Mina_22: -394598594
       Mina_15: -703815248
       Mina_2: 1058481486
