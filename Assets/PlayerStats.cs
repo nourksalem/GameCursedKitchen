@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 
 public class PlayerStats : MonoBehaviour
 {
@@ -9,6 +11,12 @@ public class PlayerStats : MonoBehaviour
     public int maxHealth = 6;
     public int health = 6;
     public static int lives = 3;
+    public Image heart1;
+    public Image heart2;
+    public Image heart3;
+
+     public static int score = 0;
+     public TextMeshProUGUI scoreUI;
 
     private float flickerTime = 0f;
     public float flickerDuration = 0.1f;
@@ -33,7 +41,7 @@ public class PlayerStats : MonoBehaviour
   
         if (isImmune == true){
 
-
+            
             SpriteFlicker();
             immunityTime = immunityTime + Time.deltaTime;
 
@@ -45,6 +53,16 @@ public class PlayerStats : MonoBehaviour
             }
 
         }
+
+        scoreUI.text = " "+ score;
+
+
+    }
+
+    void UpdateHearts(){
+        heart1.fillAmount = (this.health - 4) /2f;
+        heart2.fillAmount = (this.health - 2)/2f;
+        heart3.fillAmount =  this.health /2f;
 
     }
 
@@ -62,6 +80,7 @@ public class PlayerStats : MonoBehaviour
 
         }
 
+
     }
 
 
@@ -70,6 +89,9 @@ public class PlayerStats : MonoBehaviour
         if (isImmune == false){
 
             health = health - damage;
+            UpdateHearts();
+            Debug.Log("Damage: " + damage + "Health now: "+ health);
+
             if(health <0)
             health = 0;
 
@@ -78,6 +100,7 @@ public class PlayerStats : MonoBehaviour
 
                 FindObjectOfType<LevelManager>().RespawnPlayer();
                 health = maxHealth;
+                UpdateHearts();
                 lives--;
 
             }

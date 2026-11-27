@@ -11,11 +11,13 @@ public class PlayerController : MonoBehaviour
     public KeyCode Spacebar;
     public KeyCode L;
     public KeyCode R;
+    public KeyCode Down;
 
     public Transform groundCheck;
     public float groundCheckRadius;
     public LayerMask whatIsGround;
     private bool grounded;
+    private bool ducking;
 
     private Animator anim;
 
@@ -29,10 +31,13 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
 
-        if (Input.GetKeyDown(Spacebar) && grounded){
+        ducking = Input.GetKey(Down) && grounded;
+
+        if (Input.GetKeyDown(Spacebar) && grounded && !ducking){
 
             Jump();
         }
+        float currentSpeed= ducking ? moveSpeed* 0.5f : moveSpeed;
 
         if (Input.GetKey(L)){
             GetComponent<Rigidbody2D>().velocity = new Vector2(-moveSpeed, GetComponent<Rigidbody2D>().velocity.y);
@@ -59,9 +64,12 @@ public class PlayerController : MonoBehaviour
 
         }
 
+
         anim.SetFloat("Speed", Mathf.Abs(GetComponent<Rigidbody2D>().velocity.x));
         anim.SetFloat("Height", GetComponent<Rigidbody2D>().velocity.y);
         anim.SetBool("Grounded", grounded);
+        anim.SetBool("Ducking", ducking);
+    
     }
 
     void Jump(){
