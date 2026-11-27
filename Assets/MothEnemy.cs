@@ -48,7 +48,7 @@ public class MothEnemy : EnemyController
             FindObjectOfType<PlayerStats>().TakeDamage(damage);
 
         }
-        else if (other.tag == "Wall"){
+        else if (other.tag == "MothWall"){
 
             Flip();
             flyingHigh = !flyingHigh;

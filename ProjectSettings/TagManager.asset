@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - Wall
+  - Moth
+  - MothWall
   layers:
   - Default
   - TransparentFX

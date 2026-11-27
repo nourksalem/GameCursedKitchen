@@ -8,6 +8,7 @@ public class EnemyController : MonoBehaviour
 
     public float maxSpeed = 2;
     public int damage = 1;
+    public int health = 3;
     public SpriteRenderer sr;
 
 
@@ -35,10 +36,24 @@ public class EnemyController : MonoBehaviour
             Flip();
 
         }
-        else if (other.tag == "Wall"){
+        else if (other.tag == "MothWall"){
             Flip();
         }
 
 
+    }
+    
+    public void EnemyTakeDamage(int damage){
+
+        Debug.Log("Enemy health before: "+ health+ "damage: "+ damage);
+        health -= damage;
+        
+        if (health <= 0){
+            health = 0;
+        }
+        if (health == 0){
+            Debug.Log("Enemy Finished");
+            Destroy(gameObject);
+        }
     }
 }
