@@ -8,7 +8,7 @@ public class Collectable : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other){
         if(other.tag == "Player"){
             PlayerStats.score++;
-
+        
 
             Debug.Log("Score: "+ PlayerStats.score);
             Destroy(gameObject);

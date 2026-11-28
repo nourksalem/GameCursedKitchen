@@ -28,7 +28,7 @@ public class EnemyController : MonoBehaviour
     }
     
 
-    void OnTriggerEnter2D(Collider2D other){
+      void OnTriggerEnter2D(Collider2D other){
 
         if (other.tag == "Player"){
 
@@ -36,7 +36,7 @@ public class EnemyController : MonoBehaviour
             Flip();
 
         }
-        else if (other.tag == "MothWall"){
+        else if (other.tag == "Wall"){
             Flip();
         }
 
