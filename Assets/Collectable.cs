@@ -4,14 +4,5 @@ using UnityEngine;
 
 public class Collectable : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void OnTriggerEnter2D(Collider2D other){
-        if(other.tag == "Player"){
-            PlayerStats.score++;
-        
-
-            Debug.Log("Score: "+ PlayerStats.score);
-            Destroy(gameObject);
-        }
-    }
+    
 }

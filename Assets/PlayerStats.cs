@@ -15,8 +15,7 @@ public class PlayerStats : MonoBehaviour
     public Image heart2;
     public Image heart3;
 
-     public static int score = 0;
-     public TextMeshProUGUI scoreUI;
+    
 
     private float flickerTime = 0f;
     public float flickerDuration = 0.1f;
@@ -53,8 +52,6 @@ public class PlayerStats : MonoBehaviour
             }
 
         }
-
-        scoreUI.text = " "+ score;
 
 
     }
