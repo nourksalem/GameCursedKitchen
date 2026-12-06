@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MinaBucket
+  m_Controller: {fileID: 9100000, guid: e41cf32d314ee431fbcdc16a75b252fa, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: ca3a327f7ad814564998ef08d003e3d9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a956eb9785da648a8afe712efabeb617, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a7ace29eb0c904f7894e427655952e7e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d54ebcda3c6bb4331902b8ed48bdaa0a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 38b53fd5e7e454fcdaabaa494db453cb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2fdc20c4429f8416fb02ead5c2ef0780, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7f19501562cdd4120ab8c3fcd14d2bd5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 85a78243fa8ab4a52913188086fafb9a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 383f8add06e6249c5a8b7aac4d5c5948, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 692d2f544c2d34cfdb9ef323ae3ceeef, type: 2}
