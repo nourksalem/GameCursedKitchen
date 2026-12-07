@@ -1,0 +1,827 @@
+fileFormatVersion: 2
+guid: e6a8e67efecb5f758c7a2185ae954628
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mina_Idle_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1552
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5112613, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7529a87ffb5ff8bb0800000000000000
+      internalID: -4931452862106791337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Idle_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1552
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5045045, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67751404775e7a20800000000000000
+      internalID: 3061980952454854510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Idle_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1552
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.50678736, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8802305ec006f5bc0800000000000000
+      internalID: -3792206752724606840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Idle_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1552
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5112613, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e007bab42161afbb0800000000000000
+      internalID: -4901580976604614642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Walk_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1330
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5112613, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24a51188382cfd10800000000000000
+      internalID: 2160646144379954218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Walk_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1330
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.527027, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba466d08dd11646f0800000000000000
+      internalID: -700853048962554709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Walk_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1330
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.52262443, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57972b77edcd95000800000000000000
+      internalID: 25294120976284021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Walk_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1330
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5112613, y: 0.03153153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0667a2d99cffe4e0800000000000000
+      internalID: -1950062376033753586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Jump_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1109
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022624435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc650adcb91d0ad50800000000000000
+      internalID: 6746622708900976332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Jump_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1109
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.509009, y: 0.022624435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bb0fb4c25fe0da0800000000000000
+      internalID: -5976570084872635536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Jump_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1109
+        width: 221
+        height: 221
+      alignment: 9
+      pivot: {x: 0.48868778, y: 0.12669684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81380163f0752570800000000000000
+      internalID: 8441277267183153550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Jump_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1109
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5022523, y: 0.19909503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcc847f2e949d8b0800000000000000
+      internalID: -5126985461624419147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Fall_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 887
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.49324325, y: 0.15765765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1d99ab52a7f61e0800000000000000
+      internalID: -2202407390297861685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Fall_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 887
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0945946}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b18fc7b10cefd30800000000000000
+      internalID: 4467219104691395428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Fall_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 887
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.51809955, y: 0.06306306}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd590cd7670c4ae30800000000000000
+      internalID: 4513944341680526811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Fall_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 887
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.490991, y: 0.013513514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c557259147845480800000000000000
+      internalID: -8911349046914361918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Land_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 665
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.4954955, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a5bc65f8ed02770800000000000000
+      internalID: 8584105596986022513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Land_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 665
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.490991, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091fce26aca428b10800000000000000
+      internalID: 1982229019099984272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Land_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 665
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.48868778, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ff272f0c0584dc0800000000000000
+      internalID: -3654582307979591793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Land_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 665
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.509009, y: 0.022522522}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f285a2a6bc51e120800000000000000
+      internalID: 2441334412494078707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Hurt_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.49324325, y: 0.036199097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06b25b6a6c9d1020800000000000000
+      internalID: 2314177764419352079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Hurt_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 444
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.47297296, y: 0.04524887}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda2b988e8720d6c0800000000000000
+      internalID: -4120750165913294114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Hurt_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 444
+        width: 221
+        height: 221
+      alignment: 9
+      pivot: {x: 0.48190045, y: 0.040723983}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe1b6959ca6f96e0800000000000000
+      internalID: -1828625510667968775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Hurt_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 444
+        width: 222
+        height: 221
+      alignment: 9
+      pivot: {x: 0.509009, y: 0.03167421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c7eeb37b69d4fa0800000000000000
+      internalID: -5814825830136775583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Defeat_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.536036, y: 0.04054054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fd922911f628cb0800000000000000
+      internalID: -4863202526349369465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Defeat_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 222
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.509009, y: 0.045045044}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f642f258e735b9530800000000000000
+      internalID: 3862772908265776239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Defeat_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 222
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.479638, y: 0.067567565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c299f9df32038b060800000000000000
+      internalID: 6969373354492926252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Defeat_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 222
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5225225, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72db85237d114ee50800000000000000
+      internalID: 6837609750215572775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Celebrate_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.48873875, y: 0.022522522}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4018e7f14ecc030800000000000000
+      internalID: 3516436232987018469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Celebrate_01
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 0
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.4954955, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9219317301d4fa0800000000000000
+      internalID: -5814973715127916086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Celebrate_02
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 221
+        height: 222
+      alignment: 9
+      pivot: {x: 0.49773756, y: 0.076576576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da681fef1e6d2c50800000000000000
+      internalID: 6642086108875746007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mina_Celebrate_03
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 0
+        width: 222
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5067568, y: 0.022522522}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd365e8dd32521a0800000000000000
+      internalID: -6835017424982098508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Mina_Walk_00: 2160646144379954218
+      Mina_Land_02: -3654582307979591793
+      Mina_Celebrate_03: -6835017424982098508
+      Mina_Fall_03: -8911349046914361918
+      Mina_Celebrate_01: -5814973715127916086
+      Mina_Fall_00: -2202407390297861685
+      Mina_Defeat_03: 6837609750215572775
+      Mina_Jump_01: -5976570084872635536
+      Mina_Idle_00: -4931452862106791337
+      Mina_Hurt_03: -5814825830136775583
+      Mina_Land_01: 1982229019099984272
+      Mina_Jump_03: -5126985461624419147
+      Mina_Walk_01: -700853048962554709
+      Mina_Hurt_01: -4120750165913294114
+      Mina_Hurt_02: -1828625510667968775
+      Mina_Defeat_01: 3862772908265776239
+      Mina_Fall_01: 4467219104691395428
+      Mina_Defeat_00: -4863202526349369465
+      Mina_Hurt_00: 2314177764419352079
+      Mina_Walk_02: 25294120976284021
+      Mina_Celebrate_02: 6642086108875746007
+      Mina_Idle_01: 3061980952454854510
+      Mina_Defeat_02: 6969373354492926252
+      Mina_Jump_02: 8441277267183153550
+      Mina_Idle_03: -4901580976604614642
+      Mina_Land_03: 2441334412494078707
+      Mina_Fall_02: 4513944341680526811
+      Mina_Jump_00: 6746622708900976332
+      Mina_Land_00: 8584105596986022513
+      Mina_Idle_02: -3792206752724606840
+      Mina_Walk_03: -1950062376033753586
+      Mina_Celebrate_00: 3516436232987018469
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
