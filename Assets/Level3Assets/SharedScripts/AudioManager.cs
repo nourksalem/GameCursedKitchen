@@ -1,0 +1,43 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AudioManager : MonoBehaviour
+{
+    // Start is called before the first frame update
+
+
+    public static AudioManager Instance;
+    public AudioSource musicSource;
+    public AudioSource sfxSource;
+
+    public AudioClip gardenMusic;
+
+   
+
+    void Awake(){
+
+        if(Instance == null){
+            Instance = this;
+            DontDestroyOnLoad(gameObject)
+;
+        } else Destroy(gameObject);
+    }
+
+    void Start()
+    {
+        musicSource.clip=gardenMusic;
+        musicSource.Play();
+    }
+
+    public void PlayMusicSFX(AudioClip clip){
+        sfxSource.clip = clip;
+        sfxSource.Play();
+    }
+
+    public void PlayMusic(AudioClip clip){
+        musicSource.clip = clip;
+        musicSource.Play();
+    }
+ 
+}
