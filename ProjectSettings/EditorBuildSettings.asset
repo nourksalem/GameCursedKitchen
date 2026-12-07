@@ -21,7 +21,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Level-4.unity
     guid: 18642cee0534f49b185a626b7c77ef5b
   - enabled: 1
-    path: Assets/Scenes/Level-5.unity
+    path: Assets/Scenes/Level-5 part 1.unity
     guid: 03adb633fd3614431a8b513eaacf1e44
   - enabled: 1
     path: Assets/Scenes/GameOver.unity
