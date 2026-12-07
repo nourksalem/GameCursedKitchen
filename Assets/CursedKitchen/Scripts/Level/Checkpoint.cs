@@ -1,0 +1,17 @@
+using UnityEngine;
+
+// Lab 5 Checkpoint: a trigger that becomes the LevelManager's CurrentCheckpoint. Its position is the safe respawn point.
+public class Checkpoint : MonoBehaviour
+{
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.tag == "Player")
+            FindObjectOfType<LevelManager>().CurrentCheckpoint = this.gameObject;
+    }
+
+    void OnDrawGizmos()
+    {
+        Gizmos.color = new Color(0.3f, 1f, 0.5f, 0.8f);
+        Gizmos.DrawWireSphere(transform.position + Vector3.up * 0.4f, 0.4f);
+    }
+}
