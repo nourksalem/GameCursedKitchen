@@ -7,6 +7,6 @@ public class FallRespawnZone : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag == "Player")
-            FindObjectOfType<LevelManager>().RespawnPlayer();
+            FindObjectOfType<Level1LevelManager>().RespawnPlayer();
     }
 }

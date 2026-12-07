@@ -16,9 +16,9 @@ public class CrateSpill : MonoBehaviour
     public float playerPauseTime = 1.25f; //gives the player time to see the hazard
     public AudioClip spillSound;
 
-    public PlayerController player;
+    public Level1PlayerController player;
     public HUDController hud;
-    public LevelManager levelManager;
+    public Level1LevelManager levelManager;
 
     private SpriteRenderer sr;
     public bool isTipped { get; private set; }
@@ -57,7 +57,7 @@ public class CrateSpill : MonoBehaviour
         transform.rotation = Quaternion.Euler(0f, 0f, tipAngle);
         solidCollider.enabled = false;
         spillEffect.SetActive(true);
-        AudioManager.PlaySound(spillSound);
+        Level1AudioManager.PlaySound(spillSound);
 
         player.SetControl(false);
         hud.ShowDialogue("MINA", "Oh no, the crate!", 2.2f);

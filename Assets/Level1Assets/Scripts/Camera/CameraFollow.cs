@@ -16,14 +16,14 @@ public class CameraFollow : MonoBehaviour
     public float yOffset = 1.6f;
     public SpriteRenderer[] levelBounds; //optional: recompute minX/maxX from the background pieces for any screen shape
 
-    private PlayerController player;
+    private Level1PlayerController player;
     private float currentLook;
     private Camera cam;
 
     void Start()
     {
         cam = GetComponent<Camera>();
-        if (Target != null) player = Target.GetComponent<PlayerController>();
+        if (Target != null) player = Target.GetComponent<Level1PlayerController>();
         if (levelBounds != null && levelBounds.Length > 0 && levelBounds[0] != null)
         {
             Bounds area = levelBounds[0].bounds;

@@ -4,11 +4,11 @@ using UnityEngine;
 // Only OnTriggerEnter2D deals damage, so each distinct touch costs half a heart; standing in it does not drain hearts.
 public class SpillHazard : MonoBehaviour
 {
-    public int damage = 1; //in half hearts (PlayerStats counts health in halves)
+    public int damage = 1; //in half hearts (Level1PlayerStats counts health in halves)
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag == "Player")
-            FindObjectOfType<PlayerStats>().TakeDamage(damage);
+            FindObjectOfType<Level1PlayerStats>().TakeDamage(damage);
     }
 }

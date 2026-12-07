@@ -12,7 +12,7 @@ public class PromptZone : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag != "Player" || (showOnce && shown)) return;
-        PlayerController player = other.GetComponent<PlayerController>();
+        Level1PlayerController player = other.GetComponent<Level1PlayerController>();
         if (player != null && !player.canMove) return; //never interrupt the opening or a respawn
         shown = true;
         FindObjectOfType<HUDController>().ShowPrompt(message, displayTime);

@@ -36,24 +36,24 @@ Checkpoints: start, tall table, counter, table 2 (behind the spill), Moonberry t
 
 Damage (updated flowchart): 3 lives × 3 hearts. Each distinct puddle touch (the spill or a curse puddle) = −½ heart (the HUD shows half hearts), Hurt animation, back to the
 last checkpoint with zero velocity, ~1.5 s flicker protection. Last half heart lost (6 hits) = −1 life and hearts refill.
-0 lives (18 hits in total) = Defeat animation, Game Over, Restart. `PlayerStats` counts health in half hearts (`maxHealth` 6).
+0 lives (18 hits in total) = Defeat animation, Game Over, Restart. `Level1PlayerStats` counts health in half hearts (`maxHealth` 6).
 The Moonberry and the open door are kept through respawns; Restart resets everything.
 
 ## Where things are
 | Feature | Script / GameObject | Lab |
 |---|---|---|
 | Sorting layers Background, Default, Platforms, Props, Hazards, Player, Effects | `LevelOneSceneBuilder.EnsureLayers`, every SpriteRenderer | Lab 1 |
-| Movement, run, duck, single jump, groundCheck, Ground layer | `PlayerController` on **Mina** (+ `groundCheck` child) | Lab 2 |
-| Animations via Animator int `Motion` 0–7, flipX | `PlayerController.UpdateAnimation / PlayMotion` | Lab 3 |
+| Movement, run, duck, single jump, groundCheck, Ground layer | `Level1PlayerController` on **Mina** (+ `groundCheck` child) | Lab 2 |
+| Animations via Animator int `Motion` 0–7, flipX | `Level1PlayerController.UpdateAnimation / PlayMotion` | Lab 3 |
 | Smooth clamped camera + look-ahead | `CameraFollow` on **Main Camera** | Lab 4 |
 | Table friction (Rough Material 0.6), Mina no-friction | `Assets/CursedKitchen/Physics` | Lab 4 |
-| Checkpoints, respawn, hazard trigger | `LevelManager`, `Checkpoint` (CP_*), `SpillHazard` on **Puddle**, `FallRespawnZone` | Lab 5 |
-| Hearts, lives, immunity flicker | `PlayerStats` on **Mina** | Lab 6 |
+| Checkpoints, respawn, hazard trigger | `Level1LevelManager`, `Level1Checkpoint` (CP_*), `SpillHazard` on **Puddle**, `FallRespawnZone` | Lab 5 |
+| Hearts, lives, immunity flicker | `Level1PlayerStats` on **Mina** | Lab 6 |
 | Crate spill (once per run) | `CrateSpill` on **Crate** | Lab 5/6 |
 | Stone ledges, curse puddles near the pantry | `LevelOneSceneBuilder.Ledge / CursedPuddle` (`SpillHazard` on each **Cursed Puddle**) | Lab 5 |
 | Moonberry pickup, carry-over, locked exit | `MoonberryPickup`, `GameSession` (static), `ExitDoor` on **Pantry Door** | Lab 7 |
-| Music + SFX sources, single persistent manager | `AudioManager` prefab (DontDestroyOnLoad) | Lab 7 |
-| Canvas HUD, buttons, scene loading | `HUDController`, `NavigationController` on **HUD Canvas**, `PantryArrival` | Lab 8 |
+| Music + SFX sources, single persistent manager | `Level1AudioManager` prefab (DontDestroyOnLoad) | Lab 7 |
+| Canvas HUD, buttons, scene loading | `HUDController`, `Level1NavigationController` on **HUD Canvas**, `PantryArrival` | Lab 8 |
 | Opening sequence | `IntroCutscene` on **Opening Sequence** | — |
 
 ## Verification

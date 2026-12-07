@@ -17,7 +17,7 @@ public class MoonberryPickup : MonoBehaviour
         {
             collected = true;
             GameSession.CollectMoonberry();
-            AudioManager.PlaySound(pickupSound);
+            Level1AudioManager.PlaySound(pickupSound);
             if (collectEffect != null) Instantiate(collectEffect, transform.position, Quaternion.identity);
             hud.SetMoonberryCollected(true);
             hud.ShowDialogue("MINA", "There it is... the Moonberry!", 2.4f);

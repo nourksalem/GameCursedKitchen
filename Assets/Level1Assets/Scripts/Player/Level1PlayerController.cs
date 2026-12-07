@@ -1,9 +1,9 @@
 using UnityEngine;
 
-// Lab 2 (PlayerController, groundCheck, Ground layer) + Lab 3 (animation from movement, grounded state and vertical velocity).
+// Lab 2 (Level1PlayerController, groundCheck, Ground layer) + Lab 3 (animation from movement, grounded state and vertical velocity).
 // Buttons are read in Update(); movement and the ground check run in FixedUpdate() with the physics step.
 [RequireComponent(typeof(Rigidbody2D), typeof(SpriteRenderer), typeof(Animator))]
-public class PlayerController : MonoBehaviour
+public class Level1PlayerController : MonoBehaviour
 {
     [Header("Movement")]
     public float moveSpeed = 4f;     //how fast Mina walks
@@ -159,7 +159,7 @@ public class PlayerController : MonoBehaviour
         rb.velocity = new Vector2(rb.velocity.x, jumpHeight);
         canJumpAgain = false;
         airTime = 0f;
-        AudioManager.PlaySound(jumpSound, 0.7f);
+        Level1AudioManager.PlaySound(jumpSound, 0.7f);
     }
 
     void Landed()
@@ -167,7 +167,7 @@ public class PlayerController : MonoBehaviour
         canJumpAgain = true;
         if (airTime > 0.12f)
         {
-            AudioManager.PlaySound(landSound, 0.8f);
+            Level1AudioManager.PlaySound(landSound, 0.8f);
             PlayMotion(Land, landAnimationTime, false);
         }
         airTime = 0f;
@@ -212,7 +212,7 @@ public class PlayerController : MonoBehaviour
             footstepTimer -= Time.deltaTime * (running ? 1.5f : 1f);
             if (footstepTimer <= 0f)
             {
-                AudioManager.PlaySound(footstepSound, 0.45f);
+                Level1AudioManager.PlaySound(footstepSound, 0.45f);
                 footstepTimer = footstepInterval;
             }
         }

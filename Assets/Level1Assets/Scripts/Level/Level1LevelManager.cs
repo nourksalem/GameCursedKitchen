@@ -2,14 +2,14 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Lab 5 LevelManager (CurrentCheckpoint + RespawnPlayer) extended with the hurt / life-lost / game-over / level-complete flow.
-public class LevelManager : MonoBehaviour
+// Lab 5 Level1LevelManager (CurrentCheckpoint + RespawnPlayer) extended with the hurt / life-lost / game-over / level-complete flow.
+public class Level1LevelManager : MonoBehaviour
 {
-    public GameObject CurrentCheckpoint; //updated by Checkpoint triggers
+    public GameObject CurrentCheckpoint; //updated by Level1Checkpoint triggers
     public GameObject startCheckpoint;   //safe starting point
 
-    public PlayerController player;
-    public PlayerStats playerStats;
+    public Level1PlayerController player;
+    public Level1PlayerStats playerStats;
     public HUDController hud;
 
     [Header("Timing")]
@@ -57,10 +57,10 @@ public class LevelManager : MonoBehaviour
         player.SetControl(false);
         player.Freeze();
         player.PlayHurt();
-        AudioManager.PlaySound(hurtSound);
+        Level1AudioManager.PlaySound(hurtSound);
         if (lifeLost)
         {
-            AudioManager.PlaySound(lifeLostSound, 0.8f);
+            Level1AudioManager.PlaySound(lifeLostSound, 0.8f);
             hud.ShowPrompt("Mina lost a life!  Hearts refilled — try again.", 3f);
         }
         else
@@ -89,7 +89,7 @@ public class LevelManager : MonoBehaviour
         player.SetControl(false);
         player.Freeze();
         player.PlayDefeat();
-        AudioManager.PlaySound(lifeLostSound);
+        Level1AudioManager.PlaySound(lifeLostSound);
         hud.HidePrompt();
         yield return new WaitForSecondsRealtime(gameOverDelay);
         hud.ShowGameOver();
@@ -121,7 +121,7 @@ public class LevelManager : MonoBehaviour
         player.FaceRight(true);
         player.Freeze();
         player.PlayCelebrate();
-        AudioManager.PlaySound(successSound);
+        Level1AudioManager.PlaySound(successSound);
         hud.ShowLevelComplete("Moonberry collected — ingredient 1 of " + GameSession.totalIngredients + "\nMina steps into the pantry...");
 
         yield return new WaitForSeconds(nextLevelDelay - 1.2f);

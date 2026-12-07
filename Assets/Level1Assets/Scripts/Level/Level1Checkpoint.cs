@@ -1,12 +1,12 @@
 using UnityEngine;
 
-// Lab 5 Checkpoint: a trigger that becomes the LevelManager's CurrentCheckpoint. Its position is the safe respawn point.
-public class Checkpoint : MonoBehaviour
+// Lab 5 Level1Checkpoint: a trigger that becomes the Level1LevelManager's CurrentCheckpoint. Its position is the safe respawn point.
+public class Level1Checkpoint : MonoBehaviour
 {
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag == "Player")
-            FindObjectOfType<LevelManager>().CurrentCheckpoint = this.gameObject;
+            FindObjectOfType<Level1LevelManager>().CurrentCheckpoint = this.gameObject;
     }
 
     void OnDrawGizmos()

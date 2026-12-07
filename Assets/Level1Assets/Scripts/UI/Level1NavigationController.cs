@@ -2,8 +2,8 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Lab 8 NavigationController: attached to the Canvas; Buttons call these methods from their On Click () lists.
-public class NavigationController : MonoBehaviour
+// Lab 8 Level1NavigationController: attached to the Canvas; Buttons call these methods from their On Click () lists.
+public class Level1NavigationController : MonoBehaviour
 {
     public string levelOneScene = "LevelOne";
     public AudioClip buttonSound;
@@ -38,7 +38,7 @@ public class NavigationController : MonoBehaviour
 
     public void onClickQuit()
     {
-        AudioManager.PlaySound(buttonSound);
+        Level1AudioManager.PlaySound(buttonSound);
         Debug.Log("Quit pressed");
         Application.Quit(); //Exit the game build.exe
 #if UNITY_EDITOR
@@ -50,7 +50,7 @@ public class NavigationController : MonoBehaviour
     {
         if (loading) return false;
         loading = true;
-        AudioManager.PlaySound(buttonSound);
+        Level1AudioManager.PlaySound(buttonSound);
         foreach (Button b in GetComponentsInChildren<Button>()) b.interactable = false;
         Time.timeScale = 1f;
         return true;

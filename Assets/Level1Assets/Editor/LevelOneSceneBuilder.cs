@@ -185,8 +185,8 @@ namespace CursedKitchen.EditorTools
         static GameObject MakeAudioManagerPrefab()
         {
             Directory.CreateDirectory(Root + "/Prefabs");
-            var go = new GameObject("AudioManager");
-            var manager = go.AddComponent<AudioManager>();
+            var go = new GameObject("Level1AudioManager");
+            var manager = go.AddComponent<Level1AudioManager>();
             manager.musicSource = go.AddComponent<AudioSource>();
             manager.musicSource.playOnAwake = false;
             manager.musicSource.loop = true;
@@ -194,7 +194,7 @@ namespace CursedKitchen.EditorTools
             manager.sfxSource = go.AddComponent<AudioSource>();
             manager.sfxSource.playOnAwake = false;
             manager.levelMusic = Clip("RestaurantAmbience");
-            GameObject prefab = PrefabUtility.SaveAsPrefabAsset(go, Root + "/Prefabs/AudioManager.prefab");
+            GameObject prefab = PrefabUtility.SaveAsPrefabAsset(go, Root + "/Prefabs/Level1AudioManager.prefab");
             UnityEngine.Object.DestroyImmediate(go);
             return prefab;
         }
@@ -254,7 +254,7 @@ namespace CursedKitchen.EditorTools
             return go;
         }
 
-        static GameObject Checkpoint(string name, float x, float y, Transform parent)
+        static GameObject Level1Checkpoint(string name, float x, float y, Transform parent)
         {
             var go = new GameObject(name);
             go.transform.SetParent(parent, false);
@@ -263,7 +263,7 @@ namespace CursedKitchen.EditorTools
             circle.isTrigger = true;
             circle.radius = 0.55f;
             circle.offset = new Vector2(0f, 0.6f);
-            go.AddComponent<Checkpoint>();
+            go.AddComponent<Level1Checkpoint>();
             return go;
         }
 
@@ -439,12 +439,12 @@ namespace CursedKitchen.EditorTools
 
             // Checkpoints (Lab 5) ---------------------------------------------------------
             Transform checkpoints = new GameObject("Checkpoints").transform;
-            GameObject cpStart = Checkpoint("CP_Start", -11.2f, FloorTop + 0.02f, checkpoints);
-            Checkpoint("CP_Ledges (tall table)", tb.x + 0.8f, tb.yMax + 0.02f, checkpoints);
-            Checkpoint("CP_Counter", tc.x + 0.7f, tc.yMax + 0.02f, checkpoints);
-            GameObject cpTable2 = Checkpoint("CP_Table2 (behind spill)", t2.x + 0.8f, t2.yMax + 0.02f, checkpoints);
-            Checkpoint("CP_Table4 (Moonberry table)", t4.x + 1.0f, t4.yMax + 0.02f, checkpoints);
-            Checkpoint("CP_CurseTable (before the long spill)", td.x + 0.6f, td.yMax + 0.02f, checkpoints);
+            GameObject cpStart = Level1Checkpoint("CP_Start", -11.2f, FloorTop + 0.02f, checkpoints);
+            Level1Checkpoint("CP_Ledges (tall table)", tb.x + 0.8f, tb.yMax + 0.02f, checkpoints);
+            Level1Checkpoint("CP_Counter", tc.x + 0.7f, tc.yMax + 0.02f, checkpoints);
+            GameObject cpTable2 = Level1Checkpoint("CP_Table2 (behind spill)", t2.x + 0.8f, t2.yMax + 0.02f, checkpoints);
+            Level1Checkpoint("CP_Table4 (Moonberry table)", t4.x + 1.0f, t4.yMax + 0.02f, checkpoints);
+            Level1Checkpoint("CP_CurseTable (before the long spill)", td.x + 0.6f, td.yMax + 0.02f, checkpoints);
 
             // Mina (Lab 2 player setup, Lab 3 animator) -------------------------------------
             var player = new GameObject("Mina");
@@ -469,13 +469,13 @@ namespace CursedKitchen.EditorTools
             var groundCheck = new GameObject("groundCheck");
             groundCheck.transform.SetParent(player.transform, false);
             groundCheck.transform.localPosition = new Vector3(0f, 0.01f, 0f);
-            var controller = player.AddComponent<PlayerController>();
+            var controller = player.AddComponent<Level1PlayerController>();
             controller.groundCheck = groundCheck.transform;
             controller.whatIsGround = 1 << groundLayer;
             controller.footstepSound = Clip("Footstep");
             controller.jumpSound = Clip("Jump");
             controller.landSound = Clip("Land");
-            var stats = player.AddComponent<PlayerStats>();
+            var stats = player.AddComponent<Level1PlayerStats>();
 
             // Crate, spill and puddle --------------------------------------------------------
             Transform hazards = new GameObject("Crate And Spill").transform;
@@ -595,11 +595,11 @@ namespace CursedKitchen.EditorTools
 
             // Managers and HUD ----------------------------------------------------------------------
             var levelManagerGo = new GameObject("Level Manager");
-            var levelManager = levelManagerGo.AddComponent<LevelManager>();
+            var levelManager = levelManagerGo.AddComponent<Level1LevelManager>();
             var introGo = new GameObject("Opening Sequence");
             var intro = introGo.AddComponent<IntroCutscene>();
             PrefabUtility.InstantiatePrefab(audioPrefab);
-            HUDController hud = BuildHud(out NavigationController nav);
+            HUDController hud = BuildHud(out Level1NavigationController nav);
             nav.buttonSound = Clip("Button");
             MakeEventSystem();
 
@@ -764,12 +764,12 @@ namespace CursedKitchen.EditorTools
         static readonly Color Cream = new Color(1f, 0.95f, 0.84f);
         static readonly Color Gold = new Color(0.98f, 0.78f, 0.35f);
 
-        static HUDController BuildHud(out NavigationController nav)
+        static HUDController BuildHud(out Level1NavigationController nav)
         {
             Canvas canvas = MakeCanvas("HUD Canvas");
             Transform c = canvas.transform;
             var hud = canvas.gameObject.AddComponent<HUDController>();
-            nav = canvas.gameObject.AddComponent<NavigationController>();
+            nav = canvas.gameObject.AddComponent<Level1NavigationController>();
             Vector2 tl = new Vector2(0f, 1f), tr = new Vector2(1f, 1f), center = new Vector2(0.5f, 0.5f);
 
             // top-left: portrait, lives panel, three hearts
@@ -847,7 +847,7 @@ namespace CursedKitchen.EditorTools
             hud.levelCompleteText = Txt(UIObject("Text", complete, center, center, new Vector2(0f, -120f), new Vector2(1300f, 120f)), "", 38, Cream, TextAnchor.MiddleCenter);
             hud.levelCompletePanel = complete.gameObject;
 
-            // game over (Lab 8 buttons wired to NavigationController through On Click ())
+            // game over (Lab 8 buttons wired to Level1NavigationController through On Click ())
             RectTransform over = Stretch("Game Over Panel", c);
             Img(over, null, new Color(0f, 0f, 0f, 0.78f), true);
             Txt(UIObject("Title", over, center, center, new Vector2(0f, 200f), new Vector2(1400f, 140f)), "GAME OVER", 120, new Color(0.95f, 0.3f, 0.35f), TextAnchor.MiddleCenter, true);
@@ -914,7 +914,7 @@ namespace CursedKitchen.EditorTools
             Canvas canvas = MakeCanvas("Pantry Canvas");
             Transform c = canvas.transform;
             Vector2 center = new Vector2(0.5f, 0.5f);
-            var nav = canvas.gameObject.AddComponent<NavigationController>();
+            var nav = canvas.gameObject.AddComponent<Level1NavigationController>();
             nav.buttonSound = Clip("Button");
             var arrival = canvas.gameObject.AddComponent<PantryArrival>();
 

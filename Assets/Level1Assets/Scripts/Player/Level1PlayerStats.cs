@@ -1,9 +1,9 @@
 using UnityEngine;
 
-// Lab 6 PlayerStats (health, lives, immunity flicker) with the Lab 8 HUD hookup.
+// Lab 6 Level1PlayerStats (health, lives, immunity flicker) with the Lab 8 HUD hookup.
 // Updated Level One rules: 3 lives x 3 hearts. Each distinct hit costs half a heart (health is counted in half hearts,
 // so 3 hearts = 6); losing the last half heart costs 1 life and refills the hearts; zero lives is game over.
-public class PlayerStats : MonoBehaviour
+public class Level1PlayerStats : MonoBehaviour
 {
     public const int HalvesPerHeart = 2;
     public int maxHealth = 3 * HalvesPerHeart; //in half hearts
@@ -21,7 +21,7 @@ public class PlayerStats : MonoBehaviour
     public float immunityDuration = 2f; //covers the hurt pause plus ~1.5 s of protection after the respawn
 
     public HUDController hud;
-    public LevelManager levelManager;
+    public Level1LevelManager levelManager;
 
     public int hitsTaken { get; private set; } //distinct hits this run (useful when explaining/testing)
     public bool isDead { get; private set; }

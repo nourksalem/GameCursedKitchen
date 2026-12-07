@@ -1,12 +1,12 @@
 using UnityEngine;
 
-// Lab 7 AudioManager: one persistent instance with separate music and sound-effect sources.
+// Lab 7 Level1AudioManager: one persistent instance with separate music and sound-effect sources.
 // A copy is placed in every scene so each scene can be played on its own; on a restart or scene change the
 // newcomer destroys itself, so music never doubles up.
-public class AudioManager : MonoBehaviour
+public class Level1AudioManager : MonoBehaviour
 {
-    //Why static? Bc whole game will have only 1 instance of AudioManager
-    public static AudioManager Instance;
+    //Why static? Bc whole game will have only 1 instance of Level1AudioManager
+    public static Level1AudioManager Instance;
 
     public AudioSource musicSource; //source that plays background music
     public AudioSource sfxSource;   //source that plays sound effects

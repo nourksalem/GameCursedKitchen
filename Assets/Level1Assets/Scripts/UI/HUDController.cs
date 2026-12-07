@@ -78,16 +78,16 @@ public class HUDController : MonoBehaviour
         get { float sum = 0f; foreach (Image fill in heartFills) sum += fill.fillAmount; return sum; }
     }
 
-    //health and maxHealth are counted in half hearts (PlayerStats.HalvesPerHeart per heart)
+    //health and maxHealth are counted in half hearts (Level1PlayerStats.HalvesPerHeart per heart)
     public void UpdateHealth(int health, int maxHealth, int lives)
     {
         for (int i = 0; i < hearts.Length; i++)
         {
-            int halvesInThisHeart = Mathf.Clamp(health - i * PlayerStats.HalvesPerHeart, 0, PlayerStats.HalvesPerHeart);
-            float next = halvesInThisHeart / (float)PlayerStats.HalvesPerHeart;
+            int halvesInThisHeart = Mathf.Clamp(health - i * Level1PlayerStats.HalvesPerHeart, 0, Level1PlayerStats.HalvesPerHeart);
+            float next = halvesInThisHeart / (float)Level1PlayerStats.HalvesPerHeart;
             if (next < heartFills[i].fillAmount) heartPunch[i] = 1f;
             heartFills[i].fillAmount = next;
-            bool used = i * PlayerStats.HalvesPerHeart < maxHealth;
+            bool used = i * Level1PlayerStats.HalvesPerHeart < maxHealth;
             hearts[i].enabled = used;
             heartFills[i].enabled = used;
         }

@@ -13,9 +13,9 @@ public class ExitDoor : MonoBehaviour
     public AudioClip lockedSound;
     public AudioClip doorOpenSound;
 
-    public PlayerController player;
+    public Level1PlayerController player;
     public HUDController hud;
-    public LevelManager levelManager;
+    public Level1LevelManager levelManager;
 
     public bool isLocked { get; private set; }
     public bool playerInRange { get; private set; }
@@ -54,7 +54,7 @@ public class ExitDoor : MonoBehaviour
         if (isLocked)
         {
             lockedAttempts++;
-            AudioManager.PlaySound(lockedSound);
+            Level1AudioManager.PlaySound(lockedSound);
             hud.PulseLock();
             hud.ShowPrompt("Locked!  The door won't budge without the Moonberry.", 2.5f);
         }
@@ -70,7 +70,7 @@ public class ExitDoor : MonoBehaviour
         isLocked = false;
         doorRenderer.sprite = openSprite;
         exitArrow.SetActive(true);
-        AudioManager.PlaySound(doorOpenSound);
+        Level1AudioManager.PlaySound(doorOpenSound);
         hud.SetExitUnlocked(true);
         if (playerInRange) ShowEnterPrompt();
     }
