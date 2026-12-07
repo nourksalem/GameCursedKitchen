@@ -14,6 +14,7 @@ public class PlayerStats : MonoBehaviour
     public Image heart1;
     public Image heart2;
     public Image heart3;
+    public AudioClip hurtSound;
 
     
 
@@ -86,6 +87,7 @@ public class PlayerStats : MonoBehaviour
         if (isImmune == false){
 
             health = health - damage;
+            AudioManager.Instance.PlayMusicSFX(hurtSound);
             UpdateHearts();
             Debug.Log("Damage: " + damage + "Health now: "+ health);
 

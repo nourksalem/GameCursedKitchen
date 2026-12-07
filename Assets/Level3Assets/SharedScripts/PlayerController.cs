@@ -20,6 +20,8 @@ public class PlayerController : MonoBehaviour
     private bool ducking;
 
     private Animator anim;
+    public AudioClip jumpSound;
+    public AudioSource walkSource;
 
 
     void Start()
@@ -69,12 +71,20 @@ public class PlayerController : MonoBehaviour
         anim.SetFloat("Height", GetComponent<Rigidbody2D>().velocity.y);
         anim.SetBool("Grounded", grounded);
         anim.SetBool("Ducking", ducking);
+        if (walkSource != null)   
+{
+    bool walking = grounded && Mathf.Abs(GetComponent<Rigidbody2D>().velocity.x) > 0.1f;
+    if (walking && !walkSource.isPlaying) walkSource.Play();
+    if (!walking && walkSource.isPlaying) walkSource.Stop();
+}
     
     }
 
     void Jump(){
 
         GetComponent<Rigidbody2D>().velocity = new Vector2(GetComponent<Rigidbody2D>().velocity.x, jumpHeight);
+        AudioManager.Instance.PlayMusicSFX(jumpSound);
+        
     }
 
 

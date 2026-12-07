@@ -13,7 +13,7 @@ public class AudioManager : MonoBehaviour
 
     public AudioClip gardenMusic;
 
-    public AudioClip[] variousSFX;
+   
 
     void Awake(){
 
@@ -39,14 +39,5 @@ public class AudioManager : MonoBehaviour
         musicSource.clip = clip;
         musicSource.Play();
     }
-    // Update is called once per frame
-    public void PlayRandomSFX(params AudioClip[] clips){
-        variousSFX=clips;
-        int index = Random.Range(0, variousSFX.Length);
-        sfxSource.PlayOneShot(variousSFX[index]);
-    }
-    void Update()
-    {
-        
-    }
+ 
 }
