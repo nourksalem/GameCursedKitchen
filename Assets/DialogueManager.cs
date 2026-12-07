@@ -9,7 +9,7 @@ public class DialogueManager : MonoBehaviour
 
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
-    private int index = 0;
+    public int index = 0;
     public float typingSpeed;
     public GameObject continueButton;
     public GameObject dialogueBox;
@@ -26,8 +26,9 @@ public class DialogueManager : MonoBehaviour
     }
 
     public IEnumerator TypeDialogue(){
-
+        
         dialogueBox.SetActive(true);
+        textDisplay.text="";
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
         
         foreach(char letter in dialogueSentences[index].ToCharArray()){

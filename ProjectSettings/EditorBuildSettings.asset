@@ -9,9 +9,21 @@ EditorBuildSettings:
     path: Assets/Scenes/IntroSplashScreen.unity
     guid: 7e854eed939284215882b351a452a1ba
   - enabled: 1
-    path: Assets/Scenes/Level-3.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/Level-1.unity
+    guid: d3fa16afaf542434f8b600d68737cca9
   - enabled: 1
     path: Assets/Scenes/Level-2.unity
     guid: 97ce4ecb65be84f27861716fffdbcf3a
+  - enabled: 1
+    path: Assets/Scenes/Level-3.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Level-4.unity
+    guid: 18642cee0534f49b185a626b7c77ef5b
+  - enabled: 1
+    path: Assets/Scenes/Level-5.unity
+    guid: 03adb633fd3614431a8b513eaacf1e44
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 8e487ec7d7be94edfaf8f53b2636a3fa
   m_configObjects: {}

@@ -4,15 +4,14 @@ using UnityEngine;
 
 public class ThornsDamage : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+    public int damage = 2;
 
-    // Update is called once per frame
-    void Update()
+    void OnTriggerEnter2D(Collider2D other)
     {
-        
+        if (other.tag == "Player")
+        {
+            FindObjectOfType<LevelManager>().RespawnPlayer();
+            FindObjectOfType<PlayerStats>().TakeDamage(damage);
+        }
     }
 }

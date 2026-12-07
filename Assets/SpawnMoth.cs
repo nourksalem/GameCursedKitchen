@@ -4,29 +4,33 @@ using UnityEngine;
 
 public class SpawnMoth : MonoBehaviour
 {
-    // Start is called before the first frame update
-
-
     public Transform enemy;
     public Transform spawnPoint;
+    public int maxMoths = 3;
+    public float timeBetweenMoths = 3f;
 
-   
+    private int spawnedCount = 0;
+    private bool spawning = false;
 
-
-
-    void RespawnEnemy()
+    IEnumerator SpawnMoths()
     {
-        
-          Instantiate (enemy, spawnPoint.transform.position, spawnPoint.transform.rotation);
-        
-    }
-    void OnTriggerEnter2D(Collider2D other){
+        spawning = true;
 
-        if (other.gameObject.tag == "Player"){
-            RespawnEnemy();
+        while (spawnedCount < maxMoths)
+        {
+            Instantiate(enemy, spawnPoint.transform.position, spawnPoint.transform.rotation);
+            spawnedCount++;
+            yield return new WaitForSeconds(timeBetweenMoths);
         }
 
+        spawning = false;
     }
 
-
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.tag == "Player" && spawning == false && spawnedCount < maxMoths)
+        {
+            StartCoroutine(SpawnMoths());
+        }
+    }
 }

@@ -108,10 +108,10 @@ TextureImporter:
       name: Emily_0
       rect:
         serializedVersion: 2
-        x: 59
-        y: 5
-        width: 109
-        height: 221
+        x: 0
+        y: 0
+        width: 543
+        height: 724
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -129,10 +129,10 @@ TextureImporter:
       name: Emily_1
       rect:
         serializedVersion: 2
-        x: 227
-        y: 5
-        width: 145
-        height: 222
+        x: 543
+        y: 0
+        width: 543
+        height: 724
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -150,10 +150,10 @@ TextureImporter:
       name: Emily_2
       rect:
         serializedVersion: 2
-        x: 424
-        y: 5
-        width: 130
-        height: 222
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: Emily_3
       rect:
         serializedVersion: 2
-        x: 620
-        y: 5
-        width: 111
-        height: 222
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
