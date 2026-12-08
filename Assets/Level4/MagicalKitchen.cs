@@ -78,6 +78,7 @@ public class MagicalKitchen : MonoBehaviour
     internal Sprite CarriedBucket => !Inventory.hasBucket ? null : Inventory.bucketFull ? bucketFullIcon : bucketEmptyIcon;
 
     private const int HealthPerHeart = 2;
+    private const int FallDamage = HealthPerHeart / 2;
     private const int FullHealth = 3 * HealthPerHeart;
     private bool hasSalt, hasPan, copperClosed, ironClosed, hasPepper, hasButter, arenaActive;
     private bool HasIngredients => hasSalt && hasPepper && hasButter;
@@ -154,7 +155,10 @@ public class MagicalKitchen : MonoBehaviour
         clock += Time.deltaTime;
         if (mina.Hitbox.bounds.max.y < fallLimit)
         {
-            Respawn("Back at the checkpoint. Your progress is saved.");
+            bool lostLife = ApplyDamage(FallDamage);
+            if (!failed)
+                Respawn(lostLife ? "Back at the checkpoint. Your progress is saved."
+                    : "Lost half a heart. Back at the checkpoint.");
             return;
         }
         if (Input.GetKeyDown(KeyCode.E)) Interact();
@@ -548,8 +552,16 @@ public class MagicalKitchen : MonoBehaviour
         if (clock < invulnerableUntil || failed) return false;
         invulnerableUntil = clock + 1.15f;
         shakeUntil = clock + .18f;
+        bool lostLife = ApplyDamage(HealthPerHeart);
+        if (lostLife && !failed)
+            Respawn("Back at the checkpoint. Your progress is saved.");
+        return lostLife;
+    }
+
+    private bool ApplyDamage(int amount)
+    {
         Play(damageSound);
-        health = Mathf.Max(0, health - HealthPerHeart);
+        health = Mathf.Max(0, health - amount);
         if (health > 0) return false;
         lives--;
         if (lives == 0)
@@ -562,7 +574,6 @@ public class MagicalKitchen : MonoBehaviour
         }
 
         health = FullHealth;
-        Respawn("Back at the checkpoint. Your progress is saved.");
         return true;
     }
 
