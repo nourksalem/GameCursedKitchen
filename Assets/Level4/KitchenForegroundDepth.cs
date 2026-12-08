@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [DefaultExecutionOrder(125)]
-public sealed class KitchenForegroundDepth : MonoBehaviour
+public class KitchenForegroundDepth : MonoBehaviour
 {
     public Transform mina;
     public SpriteRenderer[] pierFaces;

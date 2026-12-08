@@ -1,7 +1,8 @@
+using System.Collections;
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody2D), typeof(Animator), typeof(BoxCollider2D))]
-public sealed class KitchenMina : MonoBehaviour
+[RequireComponent(typeof(Rigidbody2D), typeof(Animator))]
+public class KitchenMina : MonoBehaviour
 {
     public float walkSpeed = 4.5f;
     public float runSpeed = 6.5f;
@@ -25,6 +26,7 @@ public sealed class KitchenMina : MonoBehaviour
     public BoxCollider2D Hitbox => hitbox;
     public bool FacingRight => !sprite.flipX;
     public SpriteRenderer Sprite => sprite;
+    internal bool IsGrounded => animator.GetBool("Grounded");
 
     private void Awake()
     {
@@ -102,6 +104,34 @@ public sealed class KitchenMina : MonoBehaviour
         body.velocity = Vector2.zero;
         animator.SetFloat("Speed", 0);
         animator.SetBool("Ducking", false);
+    }
+
+    internal IEnumerator WalkIntoDoorway(float doorX)
+    {
+        Freeze();
+        body.simulated = false;
+        animator.SetBool("Grounded", true);
+        animator.SetFloat("Height", 0);
+        animator.SetFloat("Speed", walkSpeed * .6f);
+
+        Vector3 start = transform.position;
+        Vector3 threshold = new Vector3(doorX, start.y, start.z);
+        Vector3 fullSize = transform.localScale;
+        Color originalColor = sprite.color;
+        sprite.flipX = doorX < start.x;
+
+        const float seconds = .9f;
+        for (float elapsed = 0; elapsed < seconds; elapsed += Time.deltaTime)
+        {
+            float progress = elapsed / seconds;
+            float intoDoor = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.48f, 1, progress));
+            transform.position = Vector3.Lerp(start, threshold, progress) + Vector3.up * (.18f * intoDoor);
+            transform.localScale = fullSize * Mathf.Lerp(1, .78f, intoDoor);
+            sprite.color = new Color(originalColor.r, originalColor.g, originalColor.b, originalColor.a * (1 - intoDoor));
+            yield return null;
+        }
+        animator.SetFloat("Speed", 0);
+        sprite.enabled = false;
     }
 
     public void SetInputLocked(bool locked)

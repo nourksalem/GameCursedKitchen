@@ -2,24 +2,24 @@ using System;
 using UnityEngine;
 
 [DefaultExecutionOrder(100)]
-public sealed class KitchenAtmosphere : MonoBehaviour
+public class KitchenAtmosphere : MonoBehaviour
 {
     [Serializable]
-    public sealed class Parallax
+    public class Parallax
     {
         public Transform root;
         public Vector2 cameraFollow;
     }
 
     [Serializable]
-    public sealed class HangingProp
+    public class HangingProp
     {
         public Transform pivot;
         public float sway;
         public float lift;
         public float speed;
         public float phase;
-        [NonSerialized] public Vector3 home;
+        public Vector3 home { get; set; }
     }
 
     [Header("Camera depth")]

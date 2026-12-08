@@ -2,19 +2,19 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public sealed class KitchenHud : MonoBehaviour
+public class KitchenHud : MonoBehaviour
 {
-    [SerializeField] private MagicalKitchen kitchen;
-    [SerializeField] private GameObject content;
-    [SerializeField] private TextMeshProUGUI livesText, objectiveText, feedbackText, interactionText, controlsText;
-    [SerializeField] private Image[] heartFills;
-    [SerializeField] private Image saltSlot, pepperSlot, butterSlot, eggSlot, dishSlot, panSlot, bucketSlot;
+    public MagicalKitchen kitchen;
+    public GameObject content;
+    public TextMeshProUGUI livesText, objectiveText, feedbackText, interactionText, controlsText;
+    public Image[] heartFills;
+    public Image saltSlot, pepperSlot, butterSlot, eggSlot, dishSlot, panSlot, bucketSlot;
 
     private void LateUpdate()
     {
         if (!kitchen) return;
 
-        bool visible = !kitchen.IsCupboardOpen;
+        bool visible = !kitchen.IsCupboardOpen && !kitchen.IsGoblinDialogueOpen && !kitchen.IsEnteringExit;
         if (content.activeSelf != visible) content.SetActive(visible);
         if (!visible) return;
 

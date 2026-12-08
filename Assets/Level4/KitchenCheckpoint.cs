@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public sealed class KitchenCheckpoint : MonoBehaviour
+public class KitchenCheckpoint : MonoBehaviour
 {
     public Transform respawn;
     public SpriteRenderer lantern;

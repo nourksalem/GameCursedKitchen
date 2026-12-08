@@ -2,7 +2,7 @@ using UnityEngine;
 
 [ExecuteAlways]
 [DefaultExecutionOrder(120)]
-public sealed class KitchenDepthPocket : MonoBehaviour
+public class KitchenDepthPocket : MonoBehaviour
 {
     public Camera view;
     public Vector2 archSize;

@@ -6,11 +6,11 @@ using UnityEngine.UI;
 
 public class KitchenCupboard : MonoBehaviour
 {
-    [SerializeField] private GameObject panel;
-    [SerializeField] private Toggle[] ingredients;
-    [SerializeField] private Toggle salt, pepper, butter;
-    [SerializeField] private Button confirmButton;
-    [SerializeField] private TMP_Text feedback;
+    public GameObject panel;
+    public Toggle[] ingredients;
+    public Toggle salt, pepper, butter;
+    public Button confirmButton;
+    public TMP_Text feedback;
 
     public bool IsOpen => panel && panel.activeSelf;
     public event Action Accepted;

@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [RequireComponent(typeof(SpriteRenderer))]
-public sealed class KitchenChefAnimation : MonoBehaviour
+public class KitchenChefAnimation : MonoBehaviour
 {
     public Sprite idle, windup, release, stagger, broken, freed, offer;
     public SpriteRenderer eye;

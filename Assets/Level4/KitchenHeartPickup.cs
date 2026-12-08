@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public sealed class KitchenHeartPickup : MonoBehaviour
+public class KitchenHeartPickup : MonoBehaviour
 {
-    [SerializeField] private MagicalKitchen kitchen;
-    [SerializeField] private BoxCollider2D landing;
-    [SerializeField] private Transform heart;
+    public MagicalKitchen kitchen;
+    public BoxCollider2D landing;
+    public Transform heart;
 
     private Vector3 restingPoint;
 

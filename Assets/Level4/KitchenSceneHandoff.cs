@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public sealed class KitchenSceneHandoff : MonoBehaviour
+public class KitchenSceneHandoff : MonoBehaviour
 {
     public Transform traveler;
     public string destination;

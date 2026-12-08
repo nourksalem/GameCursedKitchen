@@ -2,11 +2,12 @@ using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.EventSystems;
 
-public sealed class MagicalKitchen : MonoBehaviour
+public class MagicalKitchen : MonoBehaviour
 {
     [Serializable]
-    public sealed class Vent
+    public class Vent
     {
         public BoxCollider2D area;
         public SpriteRenderer steam;
@@ -31,12 +32,18 @@ public sealed class MagicalKitchen : MonoBehaviour
     public GameObject galleryGate, pepperGate, practiceGate, arenaEntrance, arenaExit;
     public Vent[] vents;
 
+    [Header("Level 5 doorway preview")]
+    public SpriteRenderer exitFrame;
+    public Sprite hideoutBackdrop;
+
     [Header("Combat and feedback")]
     public SpriteRenderer lid, panGuard, charm, hearthGlow;
     public KitchenAtmosphere atmosphere;
     public KitchenChefAnimation chefAnimation;
     public KitchenSceneHandoff handoff;
     public KitchenCupboard cupboard;
+    public GameObject goblinDialogue;
+    public GameObject goblinDialogueContinue;
     public Transform butter;
     public Sprite butterIcon, closedCupboard, openCupboard;
     public KitchenCheckpoint[] checkpointMarkers = Array.Empty<KitchenCheckpoint>();
@@ -46,6 +53,8 @@ public sealed class MagicalKitchen : MonoBehaviour
     public Sprite heartIcon, bucketEmptyIcon, bucketFullIcon, saltIcon, pepperIcon, eggIcon, panIcon, dishIcon;
     public SpriteRenderer cookedPlate;
     public AudioSource audioSource;
+    public AudioClip doorOpenSound, doorCloseSound;
+    public KitchenMusic music;
     public float guardWindow = .27f;
     public float throwSpeed = 10;
 
@@ -55,6 +64,8 @@ public sealed class MagicalKitchen : MonoBehaviour
     internal int Lives => lives;
     internal bool IsPlayingRun => !complete && !failed;
     internal bool IsCupboardOpen => cupboard && cupboard.IsOpen;
+    internal bool IsEnteringExit => enteringExit;
+    internal bool IsGoblinDialogueOpen => goblinDialogue && goblinDialogue.activeSelf;
     private bool HasLidWarning => arenaActive && (windupUntil > 0 || (lid.enabled && !lidReturning));
     internal string HudFeedback => IsPlayingRun && !HasLidWarning && clock < messageUntil ? message : "";
 
@@ -78,6 +89,9 @@ public sealed class MagicalKitchen : MonoBehaviour
     private float messageUntil, shakeUntil, lidVelocity;
     private string message;
     private Transform checkpoint;
+    private bool exitReady, enteringExit;
+    private SpriteRenderer[] exitArrows;
+    private Sprite hideoutPreview;
     private bool lidReturning, lowThrow;
     private float throwDirection;
     private int throwIndex;
@@ -114,11 +128,19 @@ public sealed class MagicalKitchen : MonoBehaviour
 
     private void Update()
     {
+        if (IsGoblinDialogueOpen)
+        {
+            if (Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Return) ||
+                Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Escape))
+                ContinueGoblinDialogue();
+            return;
+        }
         if (cupboard && cupboard.IsOpen)
         {
             cupboard.ReadKeyboard();
             return;
         }
+        if (enteringExit) return;
         if (complete || failed)
         {
             if (Input.GetKeyDown(KeyCode.R))
@@ -126,8 +148,6 @@ public sealed class MagicalKitchen : MonoBehaviour
                 ResetRun();
                 return;
             }
-            if (complete && Input.GetKeyDown(KeyCode.E) && handoff != null)
-                handoff.Depart();
             return;
         }
 
@@ -138,7 +158,7 @@ public sealed class MagicalKitchen : MonoBehaviour
             return;
         }
         if (Input.GetKeyDown(KeyCode.E)) Interact();
-        if (complete || (cupboard && cupboard.IsOpen)) return;
+        if (complete || IsCupboardOpen || IsGoblinDialogueOpen) return;
         if (hasPan && Input.GetKeyDown(KeyCode.F))
         {
             guardUntil = clock + guardWindow;
@@ -148,10 +168,12 @@ public sealed class MagicalKitchen : MonoBehaviour
         UpdateVents();
         if (failed) return;
         UpdateCheckpoints();
+        ClosePassedGates();
         UpdateEncounter();
         if (failed) return;
         UpdateCooking();
         UpdateEffects();
+        UpdateExit();
     }
 
     private void LateUpdate()
@@ -205,9 +227,9 @@ public sealed class MagicalKitchen : MonoBehaviour
         }
         else if (Near(chef) && cracks == 3 && !prepared && !hasEggs && !eggs.gameObject.activeSelf)
         {
-            eggs.gameObject.SetActive(true);
-            if (chefAnimation) chefAnimation.OfferEggs();
-            Say("Goblin Chef: Take the eggs. A warm meal will wake the old hearth spirit.", 6);
+            goblinDialogue.SetActive(true);
+            mina.SetInputLocked(true);
+            EventSystem.current.SetSelectedGameObject(goblinDialogueContinue);
         }
         else if (Near(hearth, 1.9f) && hasEggs && HasIngredients && !prepared)
         {
@@ -226,13 +248,18 @@ public sealed class MagicalKitchen : MonoBehaviour
             }
             else Say("Wait for the marker to reach gold, then press E.");
         }
-        else if (Near(exit) && prepared)
-        {
-            HasHearthEggs = true;
-            complete = true;
-            mina.Freeze();
-            Play(finishSound);
-        }
+    }
+
+    public void ContinueGoblinDialogue()
+    {
+        if (!IsGoblinDialogueOpen) return;
+
+        EventSystem.current.SetSelectedGameObject(null);
+        goblinDialogue.SetActive(false);
+        mina.SetInputLocked(false);
+        eggs.gameObject.SetActive(true);
+        if (chefAnimation) chefAnimation.OfferEggs();
+        Say("Take the eggs to the stove.");
     }
 
     private void CollectCupboardIngredients()
@@ -273,7 +300,8 @@ public sealed class MagicalKitchen : MonoBehaviour
         StartCoroutine(PlateEggs());
         Play(finishSound);
         if (atmosphere) atmosphere.LightHearth(hearth.position);
-        Say("Hearth Eggs ready. Carry them to the iron doorway.");
+        Say("Hearth Eggs ready. Follow the arrows to the open door.");
+        StartCoroutine(OpenExitDoor());
     }
 
     private IEnumerator PlateEggs()
@@ -404,7 +432,8 @@ public sealed class MagicalKitchen : MonoBehaviour
         if (stage == 2 && !arenaActive && cracks < 3 && player.x > arenaEntrance.transform.position.x + 2)
         {
             arenaActive = true;
-            arenaEntrance.SetActive(true);
+            if (music) music.StartFight();
+            CloseGate(arenaEntrance);
             stage = 3;
             Say("Face the incoming lid and tap F to return it.", 4);
             nextThrow = clock + 1.4f;
@@ -497,7 +526,8 @@ public sealed class MagicalKitchen : MonoBehaviour
         Say("Charm cracked  " + cracks + " / 3");
         if (cracks < 3) return;
         arenaActive = false;
-        OpenGate(arenaEntrance);
+        if (music) music.WinFight();
+        if (checkpoint.position.x <= arenaEntrance.transform.position.x) OpenGate(arenaEntrance);
         charm.enabled = false;
         Say("The curse breaks. Press E beside the Goblin Chef.");
     }
@@ -525,6 +555,7 @@ public sealed class MagicalKitchen : MonoBehaviour
         if (lives == 0)
         {
             failed = true;
+            if (music) music.FadeOut();
             mina.Sprite.enabled = true;
             mina.Freeze();
             return true;
@@ -557,6 +588,7 @@ public sealed class MagicalKitchen : MonoBehaviour
 
     private void OpenGate(GameObject gate)
     {
+        Play(doorOpenSound, .65f);
         Transform slab = gate.transform.Find("Ironwork");
         if (!slab || !slab.GetComponent<SpriteRenderer>().enabled)
         {
@@ -579,6 +611,147 @@ public sealed class MagicalKitchen : MonoBehaviour
         }
         gate.SetActive(false);
         slab.localPosition = closed;
+    }
+
+    private void ClosePassedGates()
+    {
+        CloseGateBehindCheckpoint(galleryGate);
+        CloseGateBehindCheckpoint(pepperGate);
+        if (!arenaActive) CloseGateBehindCheckpoint(arenaEntrance);
+        CloseGateBehindCheckpoint(arenaExit);
+    }
+
+    private void CloseGateBehindCheckpoint(GameObject gate)
+    {
+        if (!gate || gate.activeSelf || checkpoint.position.x <= gate.transform.position.x) return;
+
+        BoxCollider2D barrier = gate.GetComponent<BoxCollider2D>();
+        float rightEdge = gate.transform.TransformPoint(barrier.offset + Vector2.right * (barrier.size.x / 2)).x;
+        if (mina.Hitbox.bounds.min.x <= rightEdge) return;
+
+        CloseGate(gate);
+    }
+
+    private void CloseGate(GameObject gate)
+    {
+        Play(doorCloseSound, .68f);
+        Transform slab = gate.transform.Find("Ironwork");
+        Vector3 closed = slab.localPosition;
+        slab.localPosition = closed + Vector3.up * 4.2f;
+        gate.SetActive(true);
+        StartCoroutine(LowerGate(slab, closed));
+    }
+
+    private IEnumerator LowerGate(Transform slab, Vector3 closed)
+    {
+        Vector3 raised = slab.localPosition;
+        for (float time = 0; time < .54f; time += Time.deltaTime)
+        {
+            slab.localPosition = Vector3.Lerp(raised, closed, Mathf.SmoothStep(0, 1, time / .54f));
+            yield return null;
+        }
+        slab.localPosition = closed;
+    }
+
+    private IEnumerator OpenExitDoor()
+    {
+        SpriteRenderer leaf = exit.GetComponent<SpriteRenderer>();
+        SpriteRenderer opening = Instantiate(leaf, exit.parent, true);
+        opening.name = "Open passage to Level 5";
+        opening.sortingOrder = leaf.sortingOrder - 1;
+        opening.color = new Color(.12f, .15f, .21f);
+        ShowHideoutPreview(opening);
+        Vector3 closed = exit.position;
+        Vector3 fullSize = exit.localScale;
+        float halfWidth = leaf.bounds.extents.x;
+        float floor = leaf.bounds.min.y;
+        Play(doorOpenSound, .74f);
+
+        for (float time = 0; time < .85f; time += Time.deltaTime)
+        {
+            float openingAmount = Mathf.SmoothStep(0, 1, time / .85f);
+            exit.localScale = new Vector3(fullSize.x * (1 - .96f * openingAmount), fullSize.y, fullSize.z);
+            exit.position = closed - Vector3.right * (halfWidth * .96f * openingAmount);
+            yield return null;
+        }
+        leaf.enabled = false;
+        exit.position = closed;
+        exit.localScale = fullSize;
+        exitReady = true;
+        ShowExitPath(floor);
+    }
+
+    private void ShowHideoutPreview(SpriteRenderer opening)
+    {
+        if (!exitFrame || !hideoutBackdrop) return;
+
+        // Frame the moonlit window, lantern and candles in the Level 5 backdrop.
+        Rect artwork = hideoutBackdrop.rect;
+        Rect crop = new Rect(
+            artwork.x + artwork.width * .549f, artwork.y + artwork.height * .135f,
+            artwork.width * .177f, artwork.height * .655f);
+        hideoutPreview = Sprite.Create(hideoutBackdrop.texture, crop,
+            new Vector2(.5f, .5f), hideoutBackdrop.pixelsPerUnit, 0, SpriteMeshType.FullRect);
+        hideoutPreview.name = "Moonlit Hideout view";
+        opening.sprite = hideoutPreview;
+        opening.color = new Color(.85f, .82f, .96f);
+
+        // Tuck the image edges beneath the iron jambs and sill.
+        Bounds frame = exitFrame.sprite.bounds;
+        Vector3 openingSize = new Vector3(frame.size.x * .738f, frame.size.y * .871f, 1);
+        opening.transform.SetParent(exitFrame.transform, false);
+        opening.transform.localPosition = frame.center - Vector3.up * (frame.size.y * .007f);
+        opening.transform.localRotation = Quaternion.identity;
+        opening.transform.localScale = new Vector3(openingSize.x / opening.sprite.bounds.size.x,
+            openingSize.y / opening.sprite.bounds.size.y, 1);
+    }
+
+    private void ShowExitPath(float floor)
+    {
+        exitArrows = new SpriteRenderer[4];
+        for (int index = 0; index < exitArrows.Length; index++)
+        {
+            var marker = new GameObject("Level 5 path arrow").AddComponent<SpriteRenderer>();
+            float x = Mathf.Lerp(hearth.position.x + 2f, exit.position.x - 1.5f, index / 3f);
+            marker.transform.position = new Vector3(x, floor + .65f, 0);
+            marker.sprite = lidRight;
+            marker.sortingOrder = 12;
+            marker.transform.localScale = Vector3.one * (.42f / lidRight.bounds.size.x);
+            exitArrows[index] = marker;
+        }
+    }
+
+    private void UpdateExit()
+    {
+        if (!exitReady) return;
+        for (int index = 0; index < exitArrows.Length; index++)
+        {
+            float pulse = .72f + .28f * Mathf.Sin(Time.time * 6f - index);
+            exitArrows[index].color = new Color(1, .77f, .37f, pulse);
+        }
+
+        if (Mathf.Abs(mina.transform.position.x - exit.position.x) > 1.2f || !mina.IsGrounded) return;
+
+        enteringExit = true;
+        StartCoroutine(EnterExit());
+    }
+
+    private IEnumerator EnterExit()
+    {
+        if (music) music.FadeOut();
+        foreach (SpriteRenderer arrow in exitArrows) arrow.enabled = false;
+        yield return mina.WalkIntoDoorway(exit.position.x);
+
+        HasHearthEggs = true;
+        complete = true;
+        if (handoff && Application.CanStreamedLevelBeLoaded(handoff.destination))
+        {
+            handoff.Depart();
+        }
+        else
+        {
+            enteringExit = false;
+        }
     }
 
     private void UpdateEffects()
@@ -635,7 +808,10 @@ public sealed class MagicalKitchen : MonoBehaviour
         messageUntil = clock + seconds;
     }
 
-    private void Play(AudioClip clip, float volume = .7f) => audioSource.PlayOneShot(clip, volume);
+    private void Play(AudioClip clip, float volume = .7f)
+    {
+        if (clip) audioSource.PlayOneShot(clip, volume);
+    }
 
     private static AudioClip Tone(string name, float from, float to, float duration)
     {
@@ -658,13 +834,14 @@ public sealed class MagicalKitchen : MonoBehaviour
     {
         Destroy(pickupSound);
         Destroy(returnSound);
+        Destroy(hideoutPreview);
         Destroy(damageSound);
         Destroy(finishSound);
     }
 
     internal string Objective()
     {
-        if (prepared) return "Carry the Hearth Eggs to the iron door";
+        if (prepared) return "Follow the arrows to the open door";
         if (!HasIngredients || !hasPan) return "Collect salt, pepper, butter, and the pan";
 
         int valves = copperReady + ironReady + (copperClosed ? 1 : 0) + (ironClosed ? 1 : 0);
@@ -687,7 +864,6 @@ public sealed class MagicalKitchen : MonoBehaviour
         if ((Near(copperValve) && !copperClosed) || (Near(ironValve) && !ironClosed)) return "E  Turn valve";
         if (Near(chef) && cracks == 3 && !prepared && !hasEggs && !eggs.gameObject.activeSelf) return "E  Talk to the Goblin Chef";
         if (Near(hearth, 1.9f) && hasEggs && !prepared) return cooking ? "E  Act when the heat is gold" : "E  Start cooking";
-        if (Near(exit) && prepared) return "E  Open iron door";
         return "";
     }
 
@@ -700,7 +876,7 @@ public sealed class MagicalKitchen : MonoBehaviour
 
     private void OnGUI()
     {
-        if (IsCupboardOpen) return;
+        if (IsCupboardOpen || IsGoblinDialogueOpen || enteringExit) return;
 
         if (titleStyle == null)
         {
@@ -722,9 +898,8 @@ public sealed class MagicalKitchen : MonoBehaviour
             float center = canvasHeight / 2;
             Panel(new Rect(240, center - 75, 480, 150));
             GUI.Label(new Rect(260, center - 61, 435, 36), complete ? "The hearth is warm again" : "Mina is out of lives", titleStyle);
-            string next = complete && handoff && Application.CanStreamedLevelBeLoaded(handoff.destination) ? "E  Continue to Level 5     /     " : "";
             GUI.Label(new Rect(260, center - 17, 435, 65), complete
-                ? "Mina carries the Hearth Eggs into the hideout.\n" + next + "R  Replay"
+                ? "Hearth Eggs ready.\nR  Replay"
                 : "R  Retry the kitchen", textStyle);
         }
         else

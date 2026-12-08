@@ -1,18 +1,18 @@
 using System;
 using UnityEngine;
 
-public sealed class KitchenRoomEffects : MonoBehaviour
+public class KitchenRoomEffects : MonoBehaviour
 {
     [Serializable]
-    public sealed class Loop
+    public class Loop
     {
         public SpriteRenderer renderer;
         public Sprite[] frames;
         public float framesPerSecond;
         public float drift;
         public float phase;
-        [NonSerialized] public Vector3 home;
-        [NonSerialized] public Color tint;
+        public Vector3 home { get; set; }
+        public Color tint { get; set; }
     }
 
     public Loop[] loops;

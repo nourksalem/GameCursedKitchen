@@ -2,7 +2,7 @@ using UnityEngine;
 
 [DefaultExecutionOrder(-30)]
 [RequireComponent(typeof(Rigidbody2D))]
-public sealed class KitchenLift : MonoBehaviour
+public class KitchenLift : MonoBehaviour
 {
     public float travel = 4;
     public float transitSeconds = 2.5f;
