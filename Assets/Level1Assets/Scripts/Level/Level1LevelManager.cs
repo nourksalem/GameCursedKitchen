@@ -18,7 +18,7 @@ public class Level1LevelManager : MonoBehaviour
     public float nextLevelDelay = 3.2f;
 
     [Header("Next level")]
-    public string nextSceneName = "Level2_Pantry";
+    public int nextSceneName = 3;
 
     [Header("Sound")]
     public AudioClip hurtSound;

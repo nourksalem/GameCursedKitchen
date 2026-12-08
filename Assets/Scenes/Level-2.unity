@@ -1519,7 +1519,7 @@ MonoBehaviour:
   levelCompletePanel: {fileID: 1618286379}
   levelCompleteFirstButton: {fileID: 634469329}
   levelCompleteText: {fileID: 1551778180}
-  nextSceneNumber: 1
+  nextSceneNumber: 4
   levelCompleteSound: {fileID: 8300000, guid: 841089e027b562248ba818b309f3d9a4, type: 3}
 --- !u!4 &213831299
 Transform:
@@ -7793,6 +7793,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textDisplay: {fileID: 191078141}
+  index: 0
   typingSpeed: 0.02
   continueButton: {fileID: 971913721}
   dialogueBox: {fileID: 480038835}
@@ -10704,7 +10705,6 @@ MonoBehaviour:
   musicSource: {fileID: 1533217528}
   sfxSource: {fileID: 1533217527}
   gardenMusic: {fileID: 8300000, guid: e6591f66393115b4ca801f77c2c77dbf, type: 3}
-  variousSFX: []
 --- !u!4 &1533217530
 Transform:
   m_ObjectHideFlags: 0
