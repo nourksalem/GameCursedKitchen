@@ -1,0 +1,1280 @@
+{
+  "target_unity": "2021.3.10f1",
+  "pixels_per_unit": 100,
+  "coordinates": "top-left pixels; Unity importer converts to bottom-left",
+  "art_style": "AI-generated pixel-art-inspired raster sprites",
+  "sheets": {
+    "Background": {
+      "file": "UnityProject/Assets/MinaLevelOne/Art/Background.png",
+      "width": 2172,
+      "height": 724,
+      "sha256": "0ee5781fac1bed5327c7a8e184b44fa786dbfe453d059a61a6fb40c424b0839b",
+      "has_alpha": false
+    },
+    "Effects": {
+      "file": "UnityProject/Assets/MinaLevelOne/Art/Effects.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "ae232af138ccc0469315582612072ca5d9d3d9060cfeaef4c72443db9b1fd7d5",
+      "has_alpha": true,
+      "fully_transparent_fraction": 0.7585,
+      "columns": 4,
+      "rows": 4,
+      "sprites": [
+        {
+          "name": "Puddle_00",
+          "cell": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            27,
+            165,
+            260,
+            62
+          ],
+          "visible_pixels": 7905
+        },
+        {
+          "name": "Puddle_01",
+          "cell": [
+            314,
+            0,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            341,
+            151,
+            259,
+            76
+          ],
+          "visible_pixels": 8258
+        },
+        {
+          "name": "Puddle_02",
+          "cell": [
+            627,
+            0,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            654,
+            138,
+            260,
+            89
+          ],
+          "visible_pixels": 8977
+        },
+        {
+          "name": "Puddle_03",
+          "cell": [
+            940,
+            0,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            967,
+            159,
+            260,
+            68
+          ],
+          "visible_pixels": 8187
+        },
+        {
+          "name": "Spill_00",
+          "cell": [
+            0,
+            314,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            56,
+            383,
+            126,
+            194
+          ],
+          "visible_pixels": 3590
+        },
+        {
+          "name": "Spill_01",
+          "cell": [
+            314,
+            314,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            356,
+            383,
+            170,
+            195
+          ],
+          "visible_pixels": 8589
+        },
+        {
+          "name": "Spill_02",
+          "cell": [
+            627,
+            314,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            651,
+            389,
+            245,
+            193
+          ],
+          "visible_pixels": 17260
+        },
+        {
+          "name": "Spill_03",
+          "cell": [
+            940,
+            314,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            991,
+            482,
+            229,
+            103
+          ],
+          "visible_pixels": 7852
+        },
+        {
+          "name": "CollectSparkle_00",
+          "cell": [
+            0,
+            627,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            126,
+            750,
+            63,
+            63
+          ],
+          "visible_pixels": 2055
+        },
+        {
+          "name": "CollectSparkle_01",
+          "cell": [
+            314,
+            627,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            404,
+            723,
+            116,
+            111
+          ],
+          "visible_pixels": 5915
+        },
+        {
+          "name": "CollectSparkle_02",
+          "cell": [
+            627,
+            627,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            663,
+            693,
+            227,
+            171
+          ],
+          "visible_pixels": 12214
+        },
+        {
+          "name": "CollectSparkle_03",
+          "cell": [
+            940,
+            627,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            998,
+            707,
+            204,
+            153
+          ],
+          "visible_pixels": 877
+        },
+        {
+          "name": "ShadowVanish_00",
+          "cell": [
+            0,
+            940,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            71,
+            978,
+            163,
+            216
+          ],
+          "visible_pixels": 16077
+        },
+        {
+          "name": "ShadowVanish_01",
+          "cell": [
+            314,
+            940,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            373,
+            978,
+            170,
+            216
+          ],
+          "visible_pixels": 14922
+        },
+        {
+          "name": "ShadowVanish_02",
+          "cell": [
+            627,
+            940,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            687,
+            984,
+            174,
+            203
+          ],
+          "visible_pixels": 6361
+        },
+        {
+          "name": "ShadowVanish_03",
+          "cell": [
+            940,
+            940,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            1047,
+            1036,
+            90,
+            126
+          ],
+          "visible_pixels": 472
+        }
+      ]
+    },
+    "Mina": {
+      "file": "UnityProject/Assets/MinaLevelOne/Art/Mina.png",
+      "width": 887,
+      "height": 1774,
+      "sha256": "d3c81bd706892ee262a21fa51f5f9918f0ec5358b1c665c4b129d2e99513e81b",
+      "has_alpha": true,
+      "fully_transparent_fraction": 0.671,
+      "columns": 4,
+      "rows": 8,
+      "sprites": [
+        {
+          "name": "Mina_Idle_00",
+          "cell": [
+            0,
+            0,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            69,
+            15,
+            89,
+            200
+          ],
+          "visible_pixels": 11335
+        },
+        {
+          "name": "Mina_Idle_01",
+          "cell": [
+            222,
+            0,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            290,
+            14,
+            88,
+            201
+          ],
+          "visible_pixels": 11311
+        },
+        {
+          "name": "Mina_Idle_02",
+          "cell": [
+            444,
+            0,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            512,
+            13,
+            88,
+            202
+          ],
+          "visible_pixels": 11280
+        },
+        {
+          "name": "Mina_Idle_03",
+          "cell": [
+            665,
+            0,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            735,
+            15,
+            87,
+            200
+          ],
+          "visible_pixels": 11311
+        },
+        {
+          "name": "Mina_Walk_00",
+          "cell": [
+            0,
+            222,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            65,
+            233,
+            97,
+            204
+          ],
+          "visible_pixels": 11905
+        },
+        {
+          "name": "Mina_Walk_01",
+          "cell": [
+            222,
+            222,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            291,
+            232,
+            96,
+            206
+          ],
+          "visible_pixels": 11066
+        },
+        {
+          "name": "Mina_Walk_02",
+          "cell": [
+            444,
+            222,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            512,
+            233,
+            95,
+            204
+          ],
+          "visible_pixels": 11853
+        },
+        {
+          "name": "Mina_Walk_03",
+          "cell": [
+            665,
+            222,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            735,
+            233,
+            87,
+            204
+          ],
+          "visible_pixels": 10462
+        },
+        {
+          "name": "Mina_Jump_00",
+          "cell": [
+            0,
+            444,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            54,
+            496,
+            114,
+            164
+          ],
+          "visible_pixels": 10753
+        },
+        {
+          "name": "Mina_Jump_01",
+          "cell": [
+            222,
+            444,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            287,
+            469,
+            96,
+            191
+          ],
+          "visible_pixels": 11527
+        },
+        {
+          "name": "Mina_Jump_02",
+          "cell": [
+            444,
+            444,
+            221,
+            221
+          ],
+          "visible_bounds": [
+            501,
+            453,
+            102,
+            184
+          ],
+          "visible_pixels": 10602
+        },
+        {
+          "name": "Mina_Jump_03",
+          "cell": [
+            665,
+            444,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            723,
+            444,
+            107,
+            177
+          ],
+          "visible_pixels": 10712
+        },
+        {
+          "name": "Mina_Fall_00",
+          "cell": [
+            0,
+            665,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            58,
+            673,
+            103,
+            179
+          ],
+          "visible_pixels": 10553
+        },
+        {
+          "name": "Mina_Fall_01",
+          "cell": [
+            222,
+            665,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            282,
+            674,
+            102,
+            192
+          ],
+          "visible_pixels": 11111
+        },
+        {
+          "name": "Mina_Fall_02",
+          "cell": [
+            444,
+            665,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            504,
+            679,
+            109,
+            194
+          ],
+          "visible_pixels": 12062
+        },
+        {
+          "name": "Mina_Fall_03",
+          "cell": [
+            665,
+            665,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            725,
+            694,
+            98,
+            190
+          ],
+          "visible_pixels": 11935
+        },
+        {
+          "name": "Mina_Land_00",
+          "cell": [
+            0,
+            887,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            53,
+            933,
+            114,
+            170
+          ],
+          "visible_pixels": 11600
+        },
+        {
+          "name": "Mina_Land_01",
+          "cell": [
+            222,
+            887,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            278,
+            922,
+            106,
+            181
+          ],
+          "visible_pixels": 11837
+        },
+        {
+          "name": "Mina_Land_02",
+          "cell": [
+            444,
+            887,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            504,
+            911,
+            96,
+            192
+          ],
+          "visible_pixels": 11741
+        },
+        {
+          "name": "Mina_Land_03",
+          "cell": [
+            665,
+            887,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            732,
+            900,
+            92,
+            204
+          ],
+          "visible_pixels": 11727
+        },
+        {
+          "name": "Mina_Hurt_00",
+          "cell": [
+            0,
+            1109,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            42,
+            1127,
+            135,
+            195
+          ],
+          "visible_pixels": 13391
+        },
+        {
+          "name": "Mina_Hurt_01",
+          "cell": [
+            222,
+            1109,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            270,
+            1131,
+            114,
+            189
+          ],
+          "visible_pixels": 12652
+        },
+        {
+          "name": "Mina_Hurt_02",
+          "cell": [
+            444,
+            1109,
+            221,
+            221
+          ],
+          "visible_bounds": [
+            503,
+            1123,
+            95,
+            198
+          ],
+          "visible_pixels": 11988
+        },
+        {
+          "name": "Mina_Hurt_03",
+          "cell": [
+            665,
+            1109,
+            222,
+            221
+          ],
+          "visible_bounds": [
+            733,
+            1120,
+            90,
+            203
+          ],
+          "visible_pixels": 11333
+        },
+        {
+          "name": "Mina_Defeat_00",
+          "cell": [
+            0,
+            1330,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            68,
+            1353,
+            102,
+            190
+          ],
+          "visible_pixels": 12221
+        },
+        {
+          "name": "Mina_Defeat_01",
+          "cell": [
+            222,
+            1330,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            270,
+            1383,
+            130,
+            159
+          ],
+          "visible_pixels": 12217
+        },
+        {
+          "name": "Mina_Defeat_02",
+          "cell": [
+            444,
+            1330,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            468,
+            1406,
+            164,
+            131
+          ],
+          "visible_pixels": 12017
+        },
+        {
+          "name": "Mina_Defeat_03",
+          "cell": [
+            665,
+            1330,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            687,
+            1437,
+            188,
+            99
+          ],
+          "visible_pixels": 11294
+        },
+        {
+          "name": "Mina_Celebrate_00",
+          "cell": [
+            0,
+            1552,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            59,
+            1565,
+            99,
+            204
+          ],
+          "visible_pixels": 12024
+        },
+        {
+          "name": "Mina_Celebrate_01",
+          "cell": [
+            222,
+            1552,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            277,
+            1565,
+            110,
+            203
+          ],
+          "visible_pixels": 12283
+        },
+        {
+          "name": "Mina_Celebrate_02",
+          "cell": [
+            444,
+            1552,
+            221,
+            222
+          ],
+          "visible_bounds": [
+            496,
+            1559,
+            116,
+            198
+          ],
+          "visible_pixels": 12020
+        },
+        {
+          "name": "Mina_Celebrate_03",
+          "cell": [
+            665,
+            1552,
+            222,
+            222
+          ],
+          "visible_bounds": [
+            730,
+            1565,
+            95,
+            204
+          ],
+          "visible_pixels": 12020
+        }
+      ]
+    },
+    "Props": {
+      "file": "UnityProject/Assets/MinaLevelOne/Art/Props.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "ede5c46ad4c398f8da67e2441c9a2e87fc4af13c67dcbed1334128b3fe76be3f",
+      "has_alpha": true,
+      "fully_transparent_fraction": 0.5343,
+      "columns": 4,
+      "rows": 4,
+      "sprites": [
+        {
+          "name": "TableLow",
+          "cell": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            19,
+            140,
+            276,
+            126
+          ],
+          "visible_pixels": 25088
+        },
+        {
+          "name": "TableTall",
+          "cell": [
+            314,
+            0,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            338,
+            82,
+            264,
+            184
+          ],
+          "visible_pixels": 30255
+        },
+        {
+          "name": "TableCloth",
+          "cell": [
+            627,
+            0,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            646,
+            128,
+            275,
+            138
+          ],
+          "visible_pixels": 27254
+        },
+        {
+          "name": "Chair",
+          "cell": [
+            940,
+            0,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            1021,
+            85,
+            157,
+            187
+          ],
+          "visible_pixels": 19035
+        },
+        {
+          "name": "CrateClosed",
+          "cell": [
+            0,
+            314,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            69,
+            426,
+            173,
+            170
+          ],
+          "visible_pixels": 27950
+        },
+        {
+          "name": "CrateTipped",
+          "cell": [
+            314,
+            314,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            369,
+            391,
+            196,
+            215
+          ],
+          "visible_pixels": 32088
+        },
+        {
+          "name": "DoorClosed",
+          "cell": [
+            627,
+            314,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            643,
+            321,
+            276,
+            294
+          ],
+          "visible_pixels": 69530
+        },
+        {
+          "name": "DoorOpen",
+          "cell": [
+            940,
+            314,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            957,
+            324,
+            276,
+            291
+          ],
+          "visible_pixels": 69030
+        },
+        {
+          "name": "FloorMiddle",
+          "cell": [
+            0,
+            627,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            19,
+            727,
+            276,
+            130
+          ],
+          "visible_pixels": 35611
+        },
+        {
+          "name": "FloorLeft",
+          "cell": [
+            314,
+            627,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            341,
+            727,
+            268,
+            130
+          ],
+          "visible_pixels": 33862
+        },
+        {
+          "name": "FloorRight",
+          "cell": [
+            627,
+            627,
+            313,
+            313
+          ],
+          "visible_bounds": [
+            646,
+            727,
+            267,
+            130
+          ],
+          "visible_pixels": 33729
+        },
+        {
+          "name": "StoneStep",
+          "cell": [
+            940,
+            627,
+            314,
+            313
+          ],
+          "visible_bounds": [
+            1018,
+            769,
+            160,
+            88
+          ],
+          "visible_pixels": 13382
+        },
+        {
+          "name": "Onion",
+          "cell": [
+            0,
+            940,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            84,
+            1009,
+            147,
+            193
+          ],
+          "visible_pixels": 17353
+        },
+        {
+          "name": "PlatesAndJar",
+          "cell": [
+            314,
+            940,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            353,
+            1034,
+            223,
+            151
+          ],
+          "visible_pixels": 22290
+        },
+        {
+          "name": "CookingPot",
+          "cell": [
+            627,
+            940,
+            313,
+            314
+          ],
+          "visible_bounds": [
+            663,
+            1020,
+            241,
+            166
+          ],
+          "visible_pixels": 25812
+        },
+        {
+          "name": "Candles",
+          "cell": [
+            940,
+            940,
+            314,
+            314
+          ],
+          "visible_bounds": [
+            987,
+            996,
+            221,
+            204
+          ],
+          "visible_pixels": 24086
+        }
+      ]
+    },
+    "UI": {
+      "file": "UnityProject/Assets/MinaLevelOne/Art/UI.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "a73cc48aea26a545a8982c6d8914eeb6da145a65ef80756b92d05c14c35fe4a9",
+      "has_alpha": true,
+      "fully_transparent_fraction": 0.5183,
+      "columns": 4,
+      "rows": 2,
+      "sprites": [
+        {
+          "name": "HeartFull",
+          "cell": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "visible_bounds": [
+            62,
+            89,
+            320,
+            283
+          ],
+          "visible_pixels": 65531
+        },
+        {
+          "name": "HeartEmpty",
+          "cell": [
+            444,
+            0,
+            443,
+            444
+          ],
+          "visible_bounds": [
+            506,
+            89,
+            319,
+            283
+          ],
+          "visible_pixels": 65339
+        },
+        {
+          "name": "MinaPortrait",
+          "cell": [
+            887,
+            0,
+            443,
+            444
+          ],
+          "visible_bounds": [
+            939,
+            27,
+            340,
+            390
+          ],
+          "visible_pixels": 98299
+        },
+        {
+          "name": "LivesPanel",
+          "cell": [
+            1330,
+            0,
+            444,
+            444
+          ],
+          "visible_bounds": [
+            1344,
+            113,
+            416,
+            181
+          ],
+          "visible_pixels": 55581
+        },
+        {
+          "name": "IngredientEmpty",
+          "cell": [
+            0,
+            444,
+            444,
+            443
+          ],
+          "visible_bounds": [
+            55,
+            483,
+            332,
+            350
+          ],
+          "visible_pixels": 95395
+        },
+        {
+          "name": "IngredientFull",
+          "cell": [
+            444,
+            444,
+            443,
+            443
+          ],
+          "visible_bounds": [
+            499,
+            484,
+            332,
+            349
+          ],
+          "visible_pixels": 95254
+        },
+        {
+          "name": "Lock",
+          "cell": [
+            887,
+            444,
+            443,
+            443
+          ],
+          "visible_bounds": [
+            981,
+            514,
+            255,
+            294
+          ],
+          "visible_pixels": 59979
+        },
+        {
+          "name": "ExitArrow",
+          "cell": [
+            1330,
+            444,
+            444,
+            443
+          ],
+          "visible_bounds": [
+            1401,
+            536,
+            302,
+            268
+          ],
+          "visible_pixels": 45253
+        }
+      ]
+    }
+  },
+  "animations": [
+    {
+      "name": "Idle",
+      "row": 1,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    {
+      "name": "Walk",
+      "row": 2,
+      "frames": 4,
+      "fps": 9,
+      "loop": true
+    },
+    {
+      "name": "Jump",
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "Fall",
+      "row": 4,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    {
+      "name": "Land",
+      "row": 5,
+      "frames": 4,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "Hurt",
+      "row": 6,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "Defeat",
+      "row": 7,
+      "frames": 4,
+      "fps": 7,
+      "loop": false
+    },
+    {
+      "name": "Celebrate",
+      "row": 8,
+      "frames": 4,
+      "fps": 7,
+      "loop": true
+    }
+  ],
+  "validation": {
+    "png_crc": "passed",
+    "alpha": "passed for all four sprite sheets",
+    "nonempty_cells": 72,
+    "script_compilation": "passed against installed Unity 2021.3.10f1 managed assemblies",
+    "editor_execution": "blocked: Unity license inactive; generated scenes and clips require running setup in an activated editor"
+  }
+}

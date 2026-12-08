@@ -1,0 +1,35 @@
+{
+  "title": "Prep Cupboard",
+  "instruction": "Choose salt, black pepper, and butter for the Hearth Eggs.",
+  "selected": "Selected",
+  "confirm": "Take ingredients",
+  "wrongSelection": "Choose only salt, black pepper, and butter.",
+  "complete": "Salt, black pepper, and butter collected.",
+  "close": "Close cupboard",
+  "items": [
+    { "id": "salt", "label": "Salt", "icon": "Pantry/Salt.png", "required": true },
+    { "id": "black_pepper", "label": "Black Pepper", "icon": "Pantry/Black Pepper.png", "required": true },
+    { "id": "paprika", "label": "Paprika", "icon": "Pantry/Paprika.png", "required": false },
+    { "id": "cinnamon", "label": "Cinnamon", "icon": "Pantry/Cinnamon.png", "required": false },
+    { "id": "flour", "label": "Flour", "icon": "Pantry/Flour.png", "required": false },
+    { "id": "sugar", "label": "Sugar", "icon": "Pantry/Sugar.png", "required": false },
+    { "id": "cloves", "label": "Cloves", "icon": "Pantry/Cloves.png", "required": false },
+    { "id": "cumin", "label": "Cumin", "icon": "Pantry/Cumin.png", "required": false },
+    { "id": "dried_basil", "label": "Dried Basil", "icon": "Pantry/Dried Basil.png", "required": false },
+    { "id": "bay_leaves", "label": "Bay Leaves", "icon": "Pantry/Bay Leaves.png", "required": false },
+    { "id": "nutmeg", "label": "Nutmeg", "icon": "Pantry/Nutmeg.png", "required": false },
+    { "id": "cocoa", "label": "Cocoa", "icon": "Pantry/Cocoa.png", "required": false },
+    { "id": "rosemary", "label": "Rosemary", "icon": "Pantry/Rosemary.png", "required": false },
+    { "id": "saffron", "label": "Saffron", "icon": "Pantry/Saffron.png", "required": false },
+    { "id": "sesame", "label": "Sesame", "icon": "Pantry/Sesame.png", "required": false },
+    { "id": "butter", "label": "Butter", "icon": "Pantry/Butter.png", "required": true }
+  ],
+  "gameplayLabels": {
+    "lidWarning": "Lid incoming",
+    "lowLidWarning": "Low lid incoming. Jump!",
+    "checkpoint": "Checkpoint",
+    "checkpointActivated": "Checkpoint activated",
+    "cookingSteps": ["Melt the butter", "Crack the eggs", "Season with salt and pepper"],
+    "cookingComplete": "Hearth Eggs ready"
+  }
+}
