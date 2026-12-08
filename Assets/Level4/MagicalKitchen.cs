@@ -97,6 +97,7 @@ public class MagicalKitchen : MonoBehaviour
     private float throwDirection;
     private int throwIndex;
     private Vector2 lidPosition;
+    private Vector3 panGrip;
     private GUIStyle titleStyle, textStyle, detailStyle, centerStyle;
     private AudioClip pickupSound, returnSound, damageSound, finishSound;
 
@@ -117,6 +118,10 @@ public class MagicalKitchen : MonoBehaviour
         }
         mina.PlaceAt(start.position);
         lid.enabled = panGuard.enabled = false;
+        panGuard.sprite = panIcon;
+        Bounds panBounds = panGuard.sprite.bounds;
+        // The handle of the battered pan is in the lower-left of the sprite.
+        panGrip = panBounds.min + Vector3.Scale(panBounds.size, new Vector3(.08f, .12f, 0));
         practiceGate.SetActive(false);
         arenaEntrance.SetActive(false);
         eggs.gameObject.SetActive(false);
@@ -182,7 +187,9 @@ public class MagicalKitchen : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (mina.Body != null) UpdateCamera(false);
+        if (mina.Body == null) return;
+        UpdatePanSwing();
+        UpdateCamera(false);
     }
 
     private void Interact()
@@ -768,19 +775,29 @@ public class MagicalKitchen : MonoBehaviour
     private void UpdateEffects()
     {
         mina.Sprite.enabled = clock >= invulnerableUntil || Mathf.FloorToInt(clock * 15) % 2 == 0;
-        panGuard.enabled = hasPan && clock < guardUntil;
-        if (panGuard.enabled)
-        {
-            float side = mina.FacingRight ? 1 : -1;
-            panGuard.transform.position = mina.transform.position + new Vector3(.68f * side, .11f);
-            panGuard.flipX = side < 0;
-        }
         if (charm.enabled)
         {
             float pulse = 1 + Mathf.Sin(clock * (windupUntil > 0 ? 24 : 5)) * .16f;
             charm.transform.localScale = Vector3.one * pulse;
         }
         hearthGlow.color = new Color(1, .8f, .47f, prepared ? .85f : .38f);
+    }
+
+    private void UpdatePanSwing()
+    {
+        panGuard.enabled = hasPan && clock < guardUntil && IsPlayingRun
+            && !enteringExit && !IsCupboardOpen && !IsGoblinDialogueOpen;
+        if (!panGuard.enabled) return;
+
+        float progress = 1 - (guardUntil - clock) / guardWindow;
+        float side = mina.FacingRight ? 1 : -1;
+        Vector3 hand = mina.Hitbox.bounds.center
+            + new Vector3(side * Mathf.Lerp(.22f, .36f, progress), Mathf.Lerp(.12f, -.08f, progress));
+        Vector3 grip = new Vector3(panGrip.x * side, panGrip.y);
+        Transform swing = panGuard.transform;
+        panGuard.flipX = side < 0;
+        swing.rotation = Quaternion.Euler(0, 0, side * Mathf.SmoothStep(48, -58, progress));
+        swing.position = hand - swing.TransformVector(grip);
     }
 
     private void UpdateCamera(bool snap)
