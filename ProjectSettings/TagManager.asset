@@ -43,6 +43,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 182731322
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
@@ -66,4 +69,19 @@ TagManager:
     locked: 0
   - name: CharactersS
     uniqueID: 3902355527
+    locked: 0
+  - name: Platforms
+    uniqueID: 1099610334
+    locked: 0
+  - name: Props_L1
+    uniqueID: 2044045329
+    locked: 0
+  - name: Hazards
+    uniqueID: 2090037013
+    locked: 0
+  - name: Player
+    uniqueID: 923056207
+    locked: 0
+  - name: Effects
+    uniqueID: 1162370758
     locked: 0

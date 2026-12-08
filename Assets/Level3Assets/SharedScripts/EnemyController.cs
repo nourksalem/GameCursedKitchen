@@ -43,17 +43,5 @@ public class EnemyController : MonoBehaviour
 
     }
     
-    public void EnemyTakeDamage(int damage){
-
-        Debug.Log("Enemy health before: "+ health+ "damage: "+ damage);
-        health -= damage;
-        
-        if (health <= 0){
-            health = 0;
-        }
-        if (health == 0){
-            Debug.Log("Enemy Finished");
-            Destroy(gameObject);
-        }
-    }
+   
 }
