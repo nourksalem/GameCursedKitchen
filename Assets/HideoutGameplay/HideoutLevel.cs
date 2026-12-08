@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using TMPro;
 
 public class HideoutLevel : MonoBehaviour
 {
@@ -16,20 +17,31 @@ public class HideoutLevel : MonoBehaviour
     public HideoutBoss boss;
     public SpriteRenderer[] candleLights;
     public Transform panDoor, stove, bossDoor, spawn;
-    public SpriteRenderer panReveal, unlockedSeal;
+    public SpriteRenderer panReveal, unlockedSeal, panClue, panSwing;
+    public TMP_Text[] candleMarks;
+    public HideoutEmber[] embers;
+    public float floorY;
     public ParticleSystem discovery, healing, doorBurst;
     public AudioSource sounds;
     public AudioClip correctSound, wrongSound, discoverySound, healSound;
 
-    private readonly bool[] inspected = new bool[3];
+    private static readonly string[] CandleNames = { "saucer", "pillar", "spire" };
+    private static readonly Color Violet = new Color(.73f, .43f, 1, .68f);
+    private static readonly Color Gold = new Color(1, .73f, .28f, 1);
+    private float lastHitUntil, nextSwing, swingUntil;
+    private int candleRevision;
+    private bool canParry;
+    private Color minaColor;
     private int candleStep;
     private bool cookingDone, busy, arena, finished, failed;
     private bool HasPan => Inventory.ingredients[MasterPan];
     private bool HasPancakes => Inventory.ingredients[Pancakes];
-    private bool Cleansed => candleStep == candleLights.Length;
+    public bool Cleansed => candleStep == candleLights.Length;
+    public bool CanExplore => Cleansed && HasPan && !arena && !busy && !failed && !finished;
 
     private IEnumerator Start()
     {
+        minaColor = mina.Sprite.color;
         Inventory.ingredients[MasterPan] = false;
         Inventory.ingredients[Pancakes] = false;
         cameraFollow.Target = mina.transform;
@@ -44,19 +56,20 @@ public class HideoutLevel : MonoBehaviour
         yield return Talk(new[] {
             "Wait, Mina! You cannot enter the boss room yet!",
             "Those creatures are far too powerful. You won't survive their attacks without something to protect yourself.",
-            "You need to find the Master's Frying Pan. It's hidden somewhere in this kitchen.",
+            "The Master's Frying Pan is behind the wooden door on the far left, where you came in.",
             "With that pan, you can prepare the Golden Hearth Pancakes.",
             "They have powerful healing magic that can restore your health during the final battle.",
-            "But first, you must cleanse the magical fire. Look carefully around the kitchen. The candles hold the answer."
+            "Look for the three purple marks over the candles. Light the one with one dot first, then two, then three."
         });
         Unlock();
-        ui.Notify("The shortest candle lights first. The tallest lights last.");
+        ui.Notify("Only the three marked candles count. Read their dots.");
     }
 
     private void Update()
     {
         ui.Refresh(stats.health, stats.maxHealth, HasPan, HasPancakes);
-        ui.candles.text = "Candles  " + candleStep + " / " + candleLights.Length;
+        panClue.enabled = Cleansed && !HasPan && !busy;
+        UpdatePanSwing();
         if (ui.IsTalking)
         {
             if (Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Return)) ui.Continue();
@@ -79,25 +92,36 @@ public class HideoutLevel : MonoBehaviour
             return;
         }
         if (Input.GetKeyDown(KeyCode.H)) Eat();
-        if (arena)
-        {
-            if (Input.GetKeyDown(KeyCode.F)) boss.TryStrike();
-            return;
-        }
+        if (Input.GetKeyDown(KeyCode.F) && HasPan) Strike();
+        if (arena) return;
         int candle = ClosestCandle();
         ui.prompt.text = Prompt(candle);
-        ui.objective.text = !Cleansed ? "Cleanse the three candles" : !HasPan ? "Find the Master's Frying Pan"
-            : !cookingDone ? "Cook the Golden Hearth Pancakes" : "Speak to Pip at the boss door";
+        if (!Cleansed)
+        {
+            ui.objective.text = "Light the three marked candles";
+            ui.candles.text = $"{candleStep} / {candleLights.Length} lit   ·   One dot → two dots → three dots";
+        }
+        else if (!HasPan)
+        {
+            ui.objective.text = "Find the Master’s Frying Pan";
+            ui.candles.text = "Search behind the wooden door on the far left";
+        }
+        else
+        {
+            ui.objective.text = cookingDone ? "Meet Pip at the boss door" : "Find the pancake stove";
+            ui.candles.text = !cookingDone ? "Head right   ·   Jump over embers or press F to scatter them"
+                : "Head right   ·   Save the pancakes for healing with H";
+        }
         if (Input.GetKeyDown(KeyCode.E)) Interact(candle);
     }
 
     private string Prompt(int candle)
     {
-        if (candle >= 0) return inspected[candle] ? "E   Activate candle" : "E   Inspect candle";
+        if (candle >= 0) return candle < candleStep ? $"The {CandleNames[candle]} candle is lit" : $"E   Light the {CandleNames[candle]} candle";
         if (Near(panDoor) && !HasPan) return "E   Search behind the wooden door";
         if (Near(stove))
             return !Cleansed ? "The fire is sealed by the candles" : !HasPan ? "The Master's Frying Pan is missing"
-                : cookingDone ? "The pancakes are ready" : "E   Cook";
+                : cookingDone ? "The pancakes are ready" : "E   Cook pancakes at the stove";
         if (Near(bossDoor)) return cookingDone ? "E   Speak to Pip" : "The boss room is still sealed";
         return "";
     }
@@ -131,62 +155,53 @@ public class HideoutLevel : MonoBehaviour
     private void ActivateCandle(int candle)
     {
         SpriteRenderer light = candleLights[candle];
-        if (!inspected[candle])
-        {
-            inspected[candle] = true;
-            light.enabled = true;
-            light.color = new Color(.71f, .4f, 1, .8f);
-            string hint = candle == 0 ? "The shortest candle. Its mark shows one dot."
-                : candle == 1 ? "The middle candle. Its mark shows two dots."
-                : "The tallest candle. Its mark shows three dots.";
-            ui.Notify(hint);
-            return;
-        }
-        if (candle < candleStep)
-        {
-            ui.Notify("This candle is already lit.");
-            return;
-        }
+        if (candle < candleStep) return;
         if (candle != candleStep)
         {
+            int revision = ++candleRevision;
             candleStep = 0;
-            foreach (SpriteRenderer flame in candleLights) flame.enabled = false;
-            StartCoroutine(Flicker(light));
+            for (int i = 0; i < candleLights.Length; i++)
+            {
+                candleLights[i].enabled = false;
+                candleMarks[i].color = Violet;
+            }
+            StartCoroutine(Flicker(light, revision));
             sounds.PlayOneShot(wrongSound, .43f);
-            ui.Notify("The flames flicker. Try the order again.");
+            ui.Notify("The flames reset. Start with the single dot.");
             return;
         }
 
         candleStep++;
         light.enabled = true;
-        StartCoroutine(Gild(light, candle));
+        candleMarks[candle].color = Gold;
+        StartCoroutine(Gild(light, candle, candleRevision));
         sounds.PlayOneShot(correctSound, .44f);
         if (Cleansed) StartCoroutine(Cleanse());
-        else ui.Notify("The candle glows gold. Find the next one.");
+        else ui.Notify(candleStep == 1 ? "One lit. Find the two-dot mark." : "Two lit. Find the three-dot mark.");
     }
 
-    private IEnumerator Gild(SpriteRenderer light, int order)
+    private IEnumerator Gild(SpriteRenderer light, int order, int revision)
     {
         Color start = new Color(.66f, .30f, 1, .8f);
         Color end = new Color(1, .74f, .24f, .92f);
-        for (float time = 0; time < .45f && candleStep > order; time += Time.deltaTime)
+        for (float time = 0; time < .45f && candleRevision == revision && candleStep > order; time += Time.deltaTime)
         {
             light.color = Color.Lerp(start, end, time / .45f);
             yield return null;
         }
-        if (candleStep > order) light.color = end;
+        if (candleRevision == revision && candleStep > order) light.color = end;
     }
 
-    private IEnumerator Flicker(SpriteRenderer light)
+    private IEnumerator Flicker(SpriteRenderer light, int revision)
     {
-        for (int i = 0; i < 4 && candleStep == 0; i++)
+        for (int i = 0; i < 4 && candleRevision == revision && candleStep == 0; i++)
         {
             light.enabled = true;
             light.color = new Color(.87f, .20f, .63f, i % 2 == 0 ? .9f : .2f);
             yield return new WaitForSeconds(.065f);
         }
         int index = System.Array.IndexOf(candleLights, light);
-        if (index < candleStep) yield break;
+        if (candleRevision != revision || index < candleStep) yield break;
         if (light.color.r > .8f) light.enabled = false;
     }
 
@@ -199,7 +214,8 @@ public class HideoutLevel : MonoBehaviour
         ui.Notify("The Magical Fire Has Been Cleansed!");
         yield return Talk(new[] {
             "Wonderful! The magical flames have been cleansed!",
-            "Now the oven is ready. Find the Master's Frying Pan and prepare those pancakes!"
+            HasPan ? "Take the pan to the stove on the right. It's time to make the pancakes."
+                : "Go back to the left wooden door. Search behind it for the pan, then take it to the stove on the right."
         });
         Unlock();
     }
@@ -218,7 +234,7 @@ public class HideoutLevel : MonoBehaviour
         }
         panReveal.enabled = false;
         Inventory.ingredients[MasterPan] = true;
-        ui.Notify("Master's Frying Pan Acquired!");
+        ui.Notify("Master's Frying Pan acquired. Press F to swing it.");
         Unlock();
     }
 
@@ -227,12 +243,15 @@ public class HideoutLevel : MonoBehaviour
         Lock();
         ui.cooking.SetActive(true);
         oven.Set(HideoutOven.State.Cooking);
+        ui.toast.gameObject.SetActive(false);
         for (float time = 0; time < CookingSeconds; time += Time.deltaTime)
         {
             ui.cookBar.value = time / CookingSeconds;
+            ui.cookingStep.text = time < 1.6f ? "Pouring the batter…" : time < 3.4f ? "Flipping the pancakes…" : "Finishing the stack…";
             yield return null;
         }
         ui.cookBar.value = 1;
+        ui.cookingStep.text = "Ready!";
         oven.Set(HideoutOven.State.Completed);
         cookingDone = true;
         Inventory.ingredients[Pancakes] = true;
@@ -267,7 +286,7 @@ public class HideoutLevel : MonoBehaviour
     private IEnumerator HealingFlash()
     {
         SpriteRenderer sprite = mina.Sprite;
-        Color original = sprite.color;
+        Color original = minaColor;
         Color warm = new Color(1, .84f, .43f, original.a);
         for (float time = 0; time < .58f; time += Time.deltaTime)
         {
@@ -290,9 +309,13 @@ public class HideoutLevel : MonoBehaviour
         mina.PlaceAt(boss.EntryPoint);
         cameraFollow.transform.position = new Vector3(52.3f, cameraFollow.transform.position.y, -10);
         boss.ShowWizard();
-        ui.objective.text = "The boss room";
+        ui.objective.text = "Defeat the Hearth Wraith";
+        ui.candles.text = "";
+        ui.toast.rectTransform.anchoredPosition += Vector2.down * 63;
+        ui.Notify("Jump or parry with F. Swing again when the Wraith turns gold.");
+        ui.toast.gameObject.SetActive(false);
         yield return ui.Fade(0, .55f);
-        yield return new WaitForSeconds(1.25f);
+        yield return new WaitForSeconds(.72f);
         boss.Summon();
         arena = true;
         Unlock();
@@ -308,8 +331,11 @@ public class HideoutLevel : MonoBehaviour
         sounds.PlayOneShot(healSound, .65f);
     }
 
-    public void BossHit()
+    public void TakeHit()
     {
+        if (busy || failed || finished || Time.time < lastHitUntil) return;
+        lastHitUntil = Time.time + 1.0f;
+        StartCoroutine(HitFlash());
         stats.health = Mathf.Max(0, stats.health - 2);
         sounds.PlayOneShot(wrongSound, .36f);
         if (stats.health > 0) return;
@@ -317,6 +343,7 @@ public class HideoutLevel : MonoBehaviour
         if (PlayerStats.lives == 0)
         {
             boss.gameObject.SetActive(false);
+            ui.bossBar.SetActive(false);
             failed = true;
             Lock();
             ui.objective.text = "Mina is out of lives";
@@ -324,8 +351,55 @@ public class HideoutLevel : MonoBehaviour
             return;
         }
         stats.health = stats.maxHealth;
-        mina.PlaceAt(boss.EntryPoint);
-        ui.Notify("Back at the boss room entrance.");
+        mina.PlaceAt(arena ? boss.EntryPoint : (Vector2)spawn.position);
+        ui.Notify(arena ? "Back at the boss room entrance." : "Back at the wooden door. Your progress is saved.");
+    }
+
+    private IEnumerator HitFlash()
+    {
+        var sprite = mina.Sprite;
+        Color original = minaColor;
+        sprite.color = new Color(1, .44f, .54f, original.a);
+        yield return new WaitForSeconds(.16f);
+        sprite.color = original;
+    }
+
+    private void Strike()
+    {
+        if (Time.time < nextSwing) return;
+        nextSwing = Time.time + .35f;
+        swingUntil = Time.time + .23f;
+        canParry = true;
+        panSwing.enabled = true;
+        sounds.PlayOneShot(correctSound, .17f);
+        if (arena) boss.TryStrike();
+        else
+            foreach (HideoutEmber ember in embers)
+                ember.TryDispel();
+    }
+
+    public bool TryPanParry(float attackDirection)
+    {
+        if (!arena || busy || !canParry || Time.time >= swingUntil ||
+            mina.FacingRight != (attackDirection < 0)) return false;
+
+        canParry = false;
+        return true;
+    }
+
+    private void UpdatePanSwing()
+    {
+        if (!panSwing.enabled) return;
+        if (Time.time >= swingUntil)
+        {
+            panSwing.enabled = false;
+            return;
+        }
+        float direction = mina.FacingRight ? 1 : -1;
+        float time = 1 - (swingUntil - Time.time) / .23f;
+        panSwing.transform.position = mina.transform.position + new Vector3(direction * (.50f + .33f * time), .34f - .33f * time, 0);
+        panSwing.flipX = direction < 0;
+        panSwing.transform.rotation = Quaternion.Euler(0, 0, direction * Mathf.Lerp(55, -44, time));
     }
 
     private IEnumerator Talk(string[] pages)

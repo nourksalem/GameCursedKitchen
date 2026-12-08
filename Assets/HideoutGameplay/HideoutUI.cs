@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class HideoutUI : MonoBehaviour
 {
     public GameObject dialogue, cooking, panItem, pancakeItem, bossBar;
-    public TMP_Text speaker, speech, objective, prompt, toast, candles, bossHint;
+    public TMP_Text speaker, speech, objective, prompt, toast, candles, bossHint, cookingStep;
     public Button continueButton, eatButton;
     public Slider cookBar, bossHealth;
     public Image[] hearts;
