@@ -1,6 +1,10 @@
 fileFormatVersion: 2
+<<<<<<< HEAD:Assets/HideoutGameplay.meta
 guid: be6604ec93228bb4298f2388a01d38a7
 folderAsset: yes
+=======
+guid: 6be88fca9c1247a08d1558964029717f
+>>>>>>> 8b64d2baab5591bfd679bc289e53861a29a9a052:Assets/Scenes/Level-4.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 

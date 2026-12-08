@@ -514,8 +514,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 21f8cbf44fe43e0504b1ae1f8a8fb584, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -541,7 +541,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 86
+  m_RootOrder: 87
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &25210311
 GameObject:
@@ -766,8 +766,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -793,7 +793,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 42
+  m_RootOrder: 43
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &34476489
 GameObject:
@@ -1207,8 +1207,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e890e39a7f856604bc7ce8f513889380, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1234,7 +1234,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 64
+  m_RootOrder: 65
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &65383104
 GameObject:
@@ -1771,7 +1771,7 @@ GameObject:
   m_Component:
   - component: {fileID: 93342608}
   - component: {fileID: 93342609}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (36)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1900,8 +1900,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 601f4a465ca11aaf5a3cabdd10875b5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1927,7 +1927,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 17
+  m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &115242189
 GameObject:
@@ -2068,8 +2068,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2095,7 +2095,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 79
+  m_RootOrder: 80
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &121170370
 GameObject:
@@ -2152,8 +2152,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2179,7 +2179,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 54
+  m_RootOrder: 55
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &121423115
 GameObject:
@@ -7216,8 +7216,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -7243,7 +7243,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 74
+  m_RootOrder: 75
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &128121650
 GameObject:
@@ -7862,8 +7862,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -7889,7 +7889,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 32
+  m_RootOrder: 33
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &159101769
 GameObject:
@@ -7946,8 +7946,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 70998121
-  m_SortingLayer: 6
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: b15089e598a2d14ba72be3575b4b8408, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -7973,7 +7973,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 93
+  m_RootOrder: 94
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &159258436
 GameObject:
@@ -8669,8 +8669,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 70998121
-  m_SortingLayer: 6
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 1fa077c306784afd8c44118046941a0a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -8696,7 +8696,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 92
+  m_RootOrder: 93
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &175122710
 GameObject:
@@ -9257,8 +9257,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 62064be61bfdaa4781fb65b24bb6e18a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9284,7 +9284,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 24
+  m_RootOrder: 25
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &193236611
 GameObject:
@@ -9727,8 +9727,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7c45f5cc9850d8af9cd8975ce0f98101, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9754,7 +9754,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 85
+  m_RootOrder: 86
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &211096190
 GameObject:
@@ -9811,8 +9811,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 4fa066352852d346736efad5437f4a46, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9838,7 +9838,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 94
+  m_RootOrder: 95
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &211708778
 GameObject:
@@ -10063,8 +10063,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10090,7 +10090,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 53
+  m_RootOrder: 54
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &230459761
 GameObject:
@@ -10270,7 +10270,7 @@ GameObject:
   m_Component:
   - component: {fileID: 233894266}
   - component: {fileID: 233894267}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (17)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10354,7 +10354,7 @@ GameObject:
   m_Component:
   - component: {fileID: 255184870}
   - component: {fileID: 255184871}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10651,8 +10651,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10678,7 +10678,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 40
+  m_RootOrder: 41
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &265781123
 GameObject:
@@ -11048,8 +11048,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: befc8dc04ae8b6da23783d08ee50e2a0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -11075,7 +11075,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 62
+  m_RootOrder: 63
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &285145068
 GameObject:
@@ -16028,8 +16028,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a85e7989a02fdff66ea6bc1fd76db2a6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16055,7 +16055,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 15
+  m_RootOrder: 16
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &308964199
 GameObject:
@@ -16189,8 +16189,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16216,7 +16216,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 57
+  m_RootOrder: 58
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &328287300
 GameObject:
@@ -16659,8 +16659,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: ac71027fb090a046ee814c3224d54d54, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16686,7 +16686,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 28
+  m_RootOrder: 29
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &348016380
 GameObject:
@@ -16910,7 +16910,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 4.8795567
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -16934,7 +16934,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 352971921}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 0.46, y: -0.06, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16953,11 +16953,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00480d5a7ec774ad8816951064227a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Target: {fileID: 0}
-  CameraSpeed: 0
-  minX: -42.71
-  maxX: 26.39743
-  minY: -6.520247
+  Target: {fileID: 1565214869}
+  CameraSpeed: 6
+  minX: 1.74
+  maxX: 48.6
+  minY: 0
   maxY: 1.895968
 --- !u!1 &353913918
 GameObject:
@@ -16969,7 +16969,7 @@ GameObject:
   m_Component:
   - component: {fileID: 353913919}
   - component: {fileID: 353913920}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17389,7 +17389,7 @@ GameObject:
   m_Component:
   - component: {fileID: 363427392}
   - component: {fileID: 363427393}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (13)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17602,8 +17602,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -17629,7 +17629,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 43
+  m_RootOrder: 44
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &372312763
 GameObject:
@@ -17641,7 +17641,7 @@ GameObject:
   m_Component:
   - component: {fileID: 372312764}
   - component: {fileID: 372312765}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (34)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18022,8 +18022,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 40cf2855c464085974ffab9ab2e691e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18049,7 +18049,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 50
+  m_RootOrder: 51
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &387345596
 GameObject:
@@ -18391,7 +18391,7 @@ GameObject:
   m_Component:
   - component: {fileID: 416298124}
   - component: {fileID: 416298125}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (23)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18604,8 +18604,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 601f4a465ca11aaf5a3cabdd10875b5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18631,7 +18631,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 48
+  m_RootOrder: 49
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &422547586
 GameObject:
@@ -18772,8 +18772,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 24ff6d993b66d7a3dc4831dc7900f036, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18799,7 +18799,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &431223456
 GameObject:
@@ -20118,7 +20118,7 @@ Transform:
   - {fileID: 165127388}
   - {fileID: 265781124}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &473386777
 GameObject:
@@ -20175,8 +20175,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -20202,7 +20202,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 76
+  m_RootOrder: 77
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &475148374
 GameObject:
@@ -21188,7 +21188,7 @@ GameObject:
   m_Component:
   - component: {fileID: 525870997}
   - component: {fileID: 525870998}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21401,8 +21401,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 62064be61bfdaa4781fb65b24bb6e18a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -21428,7 +21428,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 69
+  m_RootOrder: 70
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &539799165
 GameObject:
@@ -21440,7 +21440,7 @@ GameObject:
   m_Component:
   - component: {fileID: 539799166}
   - component: {fileID: 539799167}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (35)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21926,8 +21926,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 40cf2855c464085974ffab9ab2e691e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -21953,7 +21953,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 21
+  m_RootOrder: 22
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &560095000
 GameObject:
@@ -22301,7 +22301,7 @@ GameObject:
   m_Component:
   - component: {fileID: 573273935}
   - component: {fileID: 573273936}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22850,8 +22850,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e890e39a7f856604bc7ce8f513889380, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -22877,7 +22877,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 65
+  m_RootOrder: 66
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &594984153
 GameObject:
@@ -23147,8 +23147,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 54c18fbb7a27fb4c6da0f10c2644ff0a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -23174,7 +23174,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 14
+  m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &606845920
 GameObject:
@@ -23231,8 +23231,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 5dea322556016f9605c0cf6b21ef8b3a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -23258,7 +23258,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &610469137
 GameObject:
@@ -23315,8 +23315,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -23342,7 +23342,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 44
+  m_RootOrder: 45
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &615258307
 GameObject:
@@ -23528,8 +23528,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -23555,7 +23555,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 71
+  m_RootOrder: 72
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &620929168
 GameObject:
@@ -23780,8 +23780,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 03fe32ac9c71cb0075c87616573abbe7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -23807,7 +23807,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 26
+  m_RootOrder: 27
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &633452512
 GameObject:
@@ -24147,7 +24147,7 @@ GameObject:
   m_Component:
   - component: {fileID: 642153341}
   - component: {fileID: 642153342}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (24)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24528,8 +24528,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -24555,7 +24555,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 27
+  m_RootOrder: 28
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &654660435
 GameObject:
@@ -24612,8 +24612,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 70998121
-  m_SortingLayer: 6
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7067f94f415e6a838c4d4825663695fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -24639,7 +24639,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 89
+  m_RootOrder: 90
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &664818863
 GameObject:
@@ -24948,8 +24948,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -24975,7 +24975,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 81
+  m_RootOrder: 82
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &673708180
 GameObject:
@@ -25071,7 +25071,7 @@ GameObject:
   m_Component:
   - component: {fileID: 676480249}
   - component: {fileID: 676480250}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25452,8 +25452,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 54c18fbb7a27fb4c6da0f10c2644ff0a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -25479,7 +25479,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &689119351
 GameObject:
@@ -25671,8 +25671,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: befc8dc04ae8b6da23783d08ee50e2a0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -25698,7 +25698,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 63
+  m_RootOrder: 64
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &693440214
 GameObject:
@@ -25755,8 +25755,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: ef75523db9402e21841164d942e298b5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -25777,12 +25777,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 693440214}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.2481, y: -4.0799, z: 0}
-  m_LocalScale: {x: 1.5044, y: 1.5044, z: 1.5044}
+  m_LocalPosition: {x: -9.01, y: -4.0894, z: 0}
+  m_LocalScale: {x: 1.0306644, y: 1.0306644, z: 1.0306644}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 3
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &697022084
 GameObject:
@@ -25839,8 +25839,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -25866,7 +25866,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 37
+  m_RootOrder: 38
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &703808037
 GameObject:
@@ -26091,8 +26091,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -26118,7 +26118,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 77
+  m_RootOrder: 78
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &707953500
 GameObject:
@@ -26130,7 +26130,7 @@ GameObject:
   m_Component:
   - component: {fileID: 707953501}
   - component: {fileID: 707953502}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (27)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26550,7 +26550,7 @@ GameObject:
   m_Component:
   - component: {fileID: 720973939}
   - component: {fileID: 720973940}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (18)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26718,7 +26718,7 @@ GameObject:
   m_Component:
   - component: {fileID: 730748425}
   - component: {fileID: 730748426}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (22)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27015,8 +27015,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 4174ae9d5ef0a23ca9207fa2360d72fe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -27042,7 +27042,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 66
+  m_RootOrder: 67
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &747873520
 GameObject:
@@ -27317,8 +27317,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -27344,7 +27344,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 45
+  m_RootOrder: 46
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &755148472
 GameObject:
@@ -27608,7 +27608,7 @@ GameObject:
   m_Component:
   - component: {fileID: 767160378}
   - component: {fileID: 767160379}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28043,7 +28043,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 790911713}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.525, y: -0.2636, z: -3.3360245}
+  m_LocalPosition: {x: -0.42, y: -0.2636, z: -3.3360245}
   m_LocalScale: {x: 1.8528, y: 1.8528, z: 1.8528}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28088,8 +28088,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 945749011
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 80d087afffda5c02a9f658e96123e9b9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -29113,7 +29113,7 @@ GameObject:
   m_Component:
   - component: {fileID: 834466055}
   - component: {fileID: 834466056}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (28)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29281,7 +29281,7 @@ GameObject:
   m_Component:
   - component: {fileID: 839360104}
   - component: {fileID: 839360105}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (32)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29410,8 +29410,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 3cef94f56c3fb25867519c2630c190ff, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -29437,7 +29437,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 88
+  m_RootOrder: 89
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &859721283
 GameObject:
@@ -29494,8 +29494,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -29521,7 +29521,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 41
+  m_RootOrder: 42
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &862078897
 GameObject:
@@ -29701,7 +29701,7 @@ GameObject:
   m_Component:
   - component: {fileID: 894199667}
   - component: {fileID: 894199668}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (33)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29830,8 +29830,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -29857,7 +29857,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 34
+  m_RootOrder: 35
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &903423097
 GameObject:
@@ -30082,8 +30082,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 24ff6d993b66d7a3dc4831dc7900f036, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -30109,7 +30109,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 11
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &917824990
 GameObject:
@@ -30717,8 +30717,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -30744,7 +30744,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 83
+  m_RootOrder: 84
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &927590927
 GameObject:
@@ -31557,8 +31557,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -31584,7 +31584,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 78
+  m_RootOrder: 79
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &962406599
 GameObject:
@@ -37883,7 +37883,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1022450521}
   - component: {fileID: 1022450522}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (38)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37967,7 +37967,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1028903343}
   - component: {fileID: 1028903344}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (37)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38247,7 +38247,7 @@ Transform:
   - {fileID: 560095001}
   - {fileID: 1682350021}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1035224354
 GameObject:
@@ -38493,8 +38493,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7c45f5cc9850d8af9cd8975ce0f98101, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -38520,7 +38520,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 68
+  m_RootOrder: 69
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1038202517
 GameObject:
@@ -39003,6 +39003,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1060365132}
   - component: {fileID: 1060365133}
+  - component: {fileID: 1060365135}
+  - component: {fileID: 1060365134}
   m_Layer: 0
   m_Name: Boss Lock Closed
   m_TagString: Untagged
@@ -39077,6 +39079,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
 --- !u!1 &1061954539
 GameObject:
   m_ObjectHideFlags: 0
@@ -39113,11 +39116,15 @@ Transform:
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1061954541
+=======
+--- !u!114 &1060365134
+>>>>>>> 8b64d2baab5591bfd679bc289e53861a29a9a052
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<< HEAD
   m_GameObject: {fileID: 1061954539}
   m_Enabled: 1
   m_EditorHideFlags: 0
@@ -39126,6 +39133,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spirit: {fileID: 82450743}
   glow: {fileID: 1021663352}
+=======
+  m_GameObject: {fileID: 1060365131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 810e0a611c05cb540ac1f14f4cbfd1d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lockAnimator: {fileID: 0}
+--- !u!95 &1060365135
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060365131}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 285c125f8aced7d4dbd6fed5dab19f0d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+>>>>>>> 8b64d2baab5591bfd679bc289e53861a29a9a052
 --- !u!1 &1064566433
 GameObject:
   m_ObjectHideFlags: 0
@@ -39278,7 +39314,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1069982784}
   - component: {fileID: 1069982785}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (29)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39743,8 +39779,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -39770,7 +39806,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 59
+  m_RootOrder: 60
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1077255846
 GameObject:
@@ -40079,8 +40115,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -40106,7 +40142,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 29
+  m_RootOrder: 30
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1086488811
 GameObject:
@@ -40575,8 +40611,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -40602,7 +40638,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 33
+  m_RootOrder: 34
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1103126704
 GameObject:
@@ -40950,7 +40986,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1118549588}
   - component: {fileID: 1118549589}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41575,8 +41611,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 4ce11cb71fb43f93f9465e7e6298ef29, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -41602,7 +41638,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 96
+  m_RootOrder: 97
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1149646979
 GameObject:
@@ -42122,8 +42158,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 03fe32ac9c71cb0075c87616573abbe7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -42149,7 +42185,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 25
+  m_RootOrder: 26
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1171521736
 GameObject:
@@ -42329,7 +42365,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1174150333}
   - component: {fileID: 1174150334}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (39)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42981,7 +43017,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1191320771}
   - component: {fileID: 1191320772}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44203,7 +44239,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1250447860}
   - component: {fileID: 1250447861}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44807,8 +44843,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -44834,7 +44870,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 80
+  m_RootOrder: 81
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1285587309
 GameObject:
@@ -44975,8 +45011,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -45002,7 +45038,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 20
+  m_RootOrder: 21
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1303036177
 GameObject:
@@ -45723,8 +45759,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 4174ae9d5ef0a23ca9207fa2360d72fe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -45750,7 +45786,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 67
+  m_RootOrder: 68
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1354173616
 GameObject:
@@ -45836,6 +45872,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
 --- !u!1 &1366650147
 GameObject:
   m_ObjectHideFlags: 0
@@ -45880,6 +45917,85 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 101
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+=======
+--- !u!1001 &1367848509
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7427464391822045033, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_Name
+      value: Mina_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045040, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_SortingLayer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045040, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -392611769
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7102604
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.7102604
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7102604
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -9.0543
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.2543
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+>>>>>>> 8b64d2baab5591bfd679bc289e53861a29a9a052
 --- !u!1 &1368118647
 GameObject:
   m_ObjectHideFlags: 0
@@ -46019,8 +46135,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 3cef94f56c3fb25867519c2630c190ff, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -46046,7 +46162,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 16
+  m_RootOrder: 17
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1376277991
 GameObject:
@@ -46607,8 +46723,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: cf1dd02cac5426e08db41d6e14929df9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -46634,7 +46750,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 75
+  m_RootOrder: 76
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1401709509
 GameObject:
@@ -46814,7 +46930,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1414620104}
   - component: {fileID: 1414620105}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46943,8 +47059,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -46970,7 +47086,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 52
+  m_RootOrder: 53
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1416195919
 GameObject:
@@ -47730,8 +47846,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -47757,7 +47873,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 72
+  m_RootOrder: 73
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1437078531
 GameObject:
@@ -47898,8 +48014,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -47925,7 +48041,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 70
+  m_RootOrder: 71
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1442143758
 GameObject:
@@ -48150,8 +48266,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: dc6da8a48844a91dc94cea84aa3bb328, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -48177,7 +48293,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 51
+  m_RootOrder: 52
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1457725046
 GameObject:
@@ -48486,8 +48602,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 70998121
-  m_SortingLayer: 6
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: fa649391875039eaa62b0f171ea7fdec, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -48513,7 +48629,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 91
+  m_RootOrder: 92
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1476405436
 GameObject:
@@ -48570,8 +48686,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 24ff6d993b66d7a3dc4831dc7900f036, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -48597,7 +48713,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 13
+  m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1476882145
 GameObject:
@@ -48938,7 +49054,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1485573871}
   - component: {fileID: 1485573870}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Walkway
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49024,7 +49140,7 @@ Transform:
   - {fileID: 1022450521}
   - {fileID: 1174150333}
   m_Father: {fileID: 0}
-  m_RootOrder: 2
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1488767116
 GameObject:
@@ -49923,8 +50039,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -49950,7 +50066,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 56
+  m_RootOrder: 57
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1539657148
 GameObject:
@@ -50007,8 +50123,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 5dea322556016f9605c0cf6b21ef8b3a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -50034,7 +50150,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1542545674
 GameObject:
@@ -50288,6 +50404,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
 --- !u!1 &1559908812
 GameObject:
   m_ObjectHideFlags: 0
@@ -50364,6 +50481,13 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 25, y: 24}
   m_Pivot: {x: 0.5, y: 0.5}
+=======
+--- !u!4 &1565214869 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+  m_PrefabInstance: {fileID: 1367848509}
+  m_PrefabAsset: {fileID: 0}
+>>>>>>> 8b64d2baab5591bfd679bc289e53861a29a9a052
 --- !u!1 &1569081141
 GameObject:
   m_ObjectHideFlags: 0
@@ -50374,7 +50498,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1569081142}
   - component: {fileID: 1569081143}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51473,8 +51597,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 781e5196b1b9516a6f877bec502339d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -51500,7 +51624,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 22
+  m_RootOrder: 23
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1648342497
 GameObject:
@@ -51893,8 +52017,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 601f4a465ca11aaf5a3cabdd10875b5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -51920,7 +52044,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 18
+  m_RootOrder: 19
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1666798858
 GameObject:
@@ -57461,8 +57585,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 601f4a465ca11aaf5a3cabdd10875b5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -57488,7 +57612,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 49
+  m_RootOrder: 50
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1701599282
 GameObject:
@@ -57797,8 +57921,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -57824,7 +57948,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 55
+  m_RootOrder: 56
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1742260961
 GameObject:
@@ -58041,8 +58165,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -58068,7 +58192,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 38
+  m_RootOrder: 39
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1747000355
 GameObject:
@@ -58125,8 +58249,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -58152,7 +58276,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 35
+  m_RootOrder: 36
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1747586496
 GameObject:
@@ -58512,8 +58636,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 03fe32ac9c71cb0075c87616573abbe7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -58539,7 +58663,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 19
+  m_RootOrder: 20
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1760150684
 GameObject:
@@ -58680,8 +58804,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -58707,7 +58831,91 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 31
+  m_RootOrder: 32
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1767034687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1767034689}
+  - component: {fileID: 1767034688}
+  m_Layer: 0
+  m_Name: Fireplace Flame
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1767034688
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767034687}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -1746716911
+  m_SortingLayer: 2
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: 376dbddf0984e1d44821eb2df8bc6a9f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1.33, y: 1.22}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!4 &1767034689
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767034687}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.8, y: -3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 98
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1770720246
 GameObject:
@@ -63783,7 +63991,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1776757127}
   - component: {fileID: 1776757128}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (30)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64035,7 +64243,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1785922471}
   - component: {fileID: 1785922472}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (20)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64416,8 +64624,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: dc6da8a48844a91dc94cea84aa3bb328, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -64443,7 +64651,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 36
+  m_RootOrder: 37
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1804337146
 GameObject:
@@ -64743,7 +64951,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1817198938}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -68.40598, y: -5.284032, z: -1.9659165}
+  m_LocalPosition: {x: -68.97, y: -5.61, z: -1.9659165}
   m_LocalScale: {x: 1.9281, y: 1.9281, z: 1.9281}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -64941,8 +65149,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a25f03d7ae43812c4d856c8b11b44b49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -64968,7 +65176,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 82
+  m_RootOrder: 83
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1825690708
 GameObject:
@@ -65025,8 +65233,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: befc8dc04ae8b6da23783d08ee50e2a0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -65052,7 +65260,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 61
+  m_RootOrder: 62
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1833812600
 GameObject:
@@ -65109,8 +65317,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: a6a0b8b2ac6951b535fd8777938ee15b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -65136,7 +65344,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 30
+  m_RootOrder: 31
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1837054142
 GameObject:
@@ -65193,8 +65401,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -65220,7 +65428,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 46
+  m_RootOrder: 47
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1837475794
 GameObject:
@@ -70548,7 +70756,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1881440448}
   - component: {fileID: 1881440449}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (25)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70677,8 +70885,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: adcf1ca0867239a09621ca8c203ececa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -70704,7 +70912,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 87
+  m_RootOrder: 88
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1886635142
 GameObject:
@@ -71034,8 +71242,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -71061,7 +71269,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 39
+  m_RootOrder: 40
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1894485596
 GameObject:
@@ -71404,7 +71612,7 @@ Transform:
   - {fileID: 943945287}
   - {fileID: 667243972}
   m_Father: {fileID: 0}
-  m_RootOrder: 1
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1905407691
 GameObject:
@@ -71461,8 +71669,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7819a828afff706bd94ddf9a6859bbd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -71488,7 +71696,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 58
+  m_RootOrder: 59
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1911557026
 GameObject:
@@ -71545,8 +71753,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 24ff6d993b66d7a3dc4831dc7900f036, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -71572,7 +71780,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1912253124
 GameObject:
@@ -72040,8 +72248,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7c45f5cc9850d8af9cd8975ce0f98101, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -72061,14 +72269,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1924323294}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 29.149, y: -3.089, z: 0}
+  m_LocalRotation: {x: 0, y: -0, z: -0.009874747, w: 0.9999513}
+  m_LocalPosition: {x: 29.145952, y: -3.08897, z: 0}
   m_LocalScale: {x: 0.8818, y: 0.8818, z: 0.8818}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 84
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_RootOrder: 85
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -1.132}
 --- !u!1 &1925660637
 GameObject:
   m_ObjectHideFlags: 0
@@ -72298,7 +72506,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1931347472}
   - component: {fileID: 1931347473}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (19)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72511,8 +72719,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: e4cce7e03c48e0ec88abf083368999d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -72538,7 +72746,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 73
+  m_RootOrder: 74
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1939549391
 GameObject:
@@ -72763,8 +72971,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 70998121
-  m_SortingLayer: 6
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: ebb4cd278afbc39058a5c5bbcd5f61d1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -72790,7 +72998,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 90
+  m_RootOrder: 91
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1952418177
 GameObject:
@@ -73015,8 +73223,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2c9744acc22214a6eeb40eec84da97fa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -73042,7 +73250,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 47
+  m_RootOrder: 48
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1971567854
 GameObject:
@@ -73614,7 +73822,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2006815005}
   - component: {fileID: 2006815006}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (31)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74079,8 +74287,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: befc8dc04ae8b6da23783d08ee50e2a0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -74106,7 +74314,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 60
+  m_RootOrder: 61
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2020493180
 GameObject:
@@ -74331,8 +74539,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: f04bd7a48f14173fdbd2d2fa9d6dd6c4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -74358,7 +74566,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 95
+  m_RootOrder: 96
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2028232570
 GameObject:
@@ -74370,7 +74578,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2028232571}
   - component: {fileID: 2028232572}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74925,7 +75133,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2060006534}
   - component: {fileID: 2060006535}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (26)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75394,8 +75602,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 5dea322556016f9605c0cf6b21ef8b3a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -75421,7 +75629,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2079772740
 GameObject:
@@ -75517,7 +75725,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2081528800}
   - component: {fileID: 2081528801}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75601,7 +75809,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2087577019}
   - component: {fileID: 2087577020}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75853,7 +76061,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2093085407}
   - component: {fileID: 2093085408}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76646,8 +76854,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 945749011
-  m_SortingLayer: 5
+  m_SortingLayerID: 393799501
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 781e5196b1b9516a6f877bec502339d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -76673,7 +76881,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 23
+  m_RootOrder: 24
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2130604137
 GameObject:
@@ -76769,7 +76977,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2146217299}
   - component: {fileID: 2146217300}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (16)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76853,7 +77061,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2147162815}
   - component: {fileID: 2147162816}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (21)
   m_TagString: Untagged
   m_Icon: {fileID: 0}

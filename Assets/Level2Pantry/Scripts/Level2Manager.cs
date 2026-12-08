@@ -20,7 +20,7 @@ public class Level2Manager : MonoBehaviour
     public GameObject levelCompletePanel;
     public GameObject levelCompleteFirstButton;
     public TextMeshProUGUI levelCompleteText;
-    public int nextSceneNumber; //Level 3's number in Build Settings
+    public int nextSceneNumber = 4; //Level 3's number in Build Settings
     public AudioClip levelCompleteSound;
 
     private bool levelOver = false;
