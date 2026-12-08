@@ -64,3 +64,6 @@ TagManager:
   - name: Characters
     uniqueID: 70998121
     locked: 0
+  - name: CharactersS
+    uniqueID: 3902355527
+    locked: 0

@@ -541,7 +541,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 86
+  m_RootOrder: 87
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &25210311
 GameObject:
@@ -793,7 +793,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 42
+  m_RootOrder: 43
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &34476489
 GameObject:
@@ -1129,7 +1129,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 64
+  m_RootOrder: 65
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &65383104
 GameObject:
@@ -1561,7 +1561,7 @@ GameObject:
   m_Component:
   - component: {fileID: 93342608}
   - component: {fileID: 93342609}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (36)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1717,7 +1717,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 17
+  m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &115242189
 GameObject:
@@ -1885,7 +1885,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 79
+  m_RootOrder: 80
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &121170370
 GameObject:
@@ -1969,7 +1969,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 54
+  m_RootOrder: 55
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &123389824
 GameObject:
@@ -2221,7 +2221,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 74
+  m_RootOrder: 75
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &128121650
 GameObject:
@@ -2809,7 +2809,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 32
+  m_RootOrder: 33
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &159101769
 GameObject:
@@ -2893,7 +2893,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 93
+  m_RootOrder: 94
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &159258436
 GameObject:
@@ -3481,7 +3481,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 92
+  m_RootOrder: 93
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &175122710
 GameObject:
@@ -4069,7 +4069,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 24
+  m_RootOrder: 25
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &193236611
 GameObject:
@@ -4405,7 +4405,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 85
+  m_RootOrder: 86
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &211096190
 GameObject:
@@ -4489,7 +4489,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 94
+  m_RootOrder: 95
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &211708778
 GameObject:
@@ -4741,7 +4741,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 53
+  m_RootOrder: 54
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &230459761
 GameObject:
@@ -4921,7 +4921,7 @@ GameObject:
   m_Component:
   - component: {fileID: 233894266}
   - component: {fileID: 233894267}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (17)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5005,7 +5005,7 @@ GameObject:
   m_Component:
   - component: {fileID: 255184870}
   - component: {fileID: 255184871}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5329,7 +5329,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 40
+  m_RootOrder: 41
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &265781123
 GameObject:
@@ -5581,7 +5581,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 62
+  m_RootOrder: 63
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &285145068
 GameObject:
@@ -5749,7 +5749,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 15
+  m_RootOrder: 16
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &327364569
 GameObject:
@@ -5833,7 +5833,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 57
+  m_RootOrder: 58
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &328287300
 GameObject:
@@ -6253,7 +6253,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 28
+  m_RootOrder: 29
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &348016380
 GameObject:
@@ -6520,7 +6520,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00480d5a7ec774ad8816951064227a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Target: {fileID: 0}
+  Target: {fileID: 1565214869}
   CameraSpeed: 0
   minX: -42.71
   maxX: 26.39743
@@ -6536,7 +6536,7 @@ GameObject:
   m_Component:
   - component: {fileID: 353913919}
   - component: {fileID: 353913920}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6956,7 +6956,7 @@ GameObject:
   m_Component:
   - component: {fileID: 363427392}
   - component: {fileID: 363427393}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (13)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7196,7 +7196,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 43
+  m_RootOrder: 44
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &372312763
 GameObject:
@@ -7208,7 +7208,7 @@ GameObject:
   m_Component:
   - component: {fileID: 372312764}
   - component: {fileID: 372312765}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (34)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7616,7 +7616,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 50
+  m_RootOrder: 51
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &388528806
 GameObject:
@@ -7880,7 +7880,7 @@ GameObject:
   m_Component:
   - component: {fileID: 416298124}
   - component: {fileID: 416298125}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (23)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8120,7 +8120,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 48
+  m_RootOrder: 49
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &430384466
 GameObject:
@@ -8204,7 +8204,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &431223456
 GameObject:
@@ -9253,7 +9253,7 @@ Transform:
   - {fileID: 165127388}
   - {fileID: 265781124}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &473386777
 GameObject:
@@ -9337,7 +9337,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 76
+  m_RootOrder: 77
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &475148374
 GameObject:
@@ -10105,7 +10105,7 @@ GameObject:
   m_Component:
   - component: {fileID: 525870997}
   - component: {fileID: 525870998}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10345,7 +10345,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 69
+  m_RootOrder: 70
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &539799165
 GameObject:
@@ -10357,7 +10357,7 @@ GameObject:
   m_Component:
   - component: {fileID: 539799166}
   - component: {fileID: 539799167}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (35)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10765,7 +10765,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 21
+  m_RootOrder: 22
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &560095000
 GameObject:
@@ -11113,7 +11113,7 @@ GameObject:
   m_Component:
   - component: {fileID: 573273935}
   - component: {fileID: 573273936}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11689,7 +11689,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 65
+  m_RootOrder: 66
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &595082433
 GameObject:
@@ -11857,7 +11857,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 14
+  m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &606845920
 GameObject:
@@ -11941,7 +11941,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &610469137
 GameObject:
@@ -12025,7 +12025,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 44
+  m_RootOrder: 45
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &620309768
 GameObject:
@@ -12109,7 +12109,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 71
+  m_RootOrder: 72
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &620929168
 GameObject:
@@ -12361,7 +12361,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 26
+  m_RootOrder: 27
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &633452512
 GameObject:
@@ -12625,7 +12625,7 @@ GameObject:
   m_Component:
   - component: {fileID: 642153341}
   - component: {fileID: 642153342}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (24)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13033,7 +13033,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 27
+  m_RootOrder: 28
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &654660435
 GameObject:
@@ -13117,7 +13117,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 89
+  m_RootOrder: 90
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &664818863
 GameObject:
@@ -13453,7 +13453,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 81
+  m_RootOrder: 82
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &673708180
 GameObject:
@@ -13549,7 +13549,7 @@ GameObject:
   m_Component:
   - component: {fileID: 676480249}
   - component: {fileID: 676480250}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13957,7 +13957,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &691260312
 GameObject:
@@ -14041,7 +14041,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 63
+  m_RootOrder: 64
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &693440214
 GameObject:
@@ -14125,7 +14125,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 3
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &697022084
 GameObject:
@@ -14209,7 +14209,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 37
+  m_RootOrder: 38
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &703808037
 GameObject:
@@ -14461,7 +14461,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 77
+  m_RootOrder: 78
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &707953500
 GameObject:
@@ -14473,7 +14473,7 @@ GameObject:
   m_Component:
   - component: {fileID: 707953501}
   - component: {fileID: 707953502}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (27)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14809,7 +14809,7 @@ GameObject:
   m_Component:
   - component: {fileID: 720973939}
   - component: {fileID: 720973940}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (18)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14977,7 +14977,7 @@ GameObject:
   m_Component:
   - component: {fileID: 730748425}
   - component: {fileID: 730748426}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (22)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15301,7 +15301,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 66
+  m_RootOrder: 67
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &747873520
 GameObject:
@@ -15469,7 +15469,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 45
+  m_RootOrder: 46
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &758201676
 GameObject:
@@ -15649,7 +15649,7 @@ GameObject:
   m_Component:
   - component: {fileID: 767160378}
   - component: {fileID: 767160379}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16084,7 +16084,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 790911713}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.525, y: -0.2636, z: -3.3360245}
+  m_LocalPosition: {x: -0.42, y: -0.2636, z: -3.3360245}
   m_LocalScale: {x: 1.8528, y: 1.8528, z: 1.8528}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16129,8 +16129,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 945749011
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 80d087afffda5c02a9f658e96123e9b9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16741,7 +16741,7 @@ GameObject:
   m_Component:
   - component: {fileID: 834466055}
   - component: {fileID: 834466056}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (28)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16909,7 +16909,7 @@ GameObject:
   m_Component:
   - component: {fileID: 839360104}
   - component: {fileID: 839360105}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (32)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17065,7 +17065,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 88
+  m_RootOrder: 89
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &859721283
 GameObject:
@@ -17149,7 +17149,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 41
+  m_RootOrder: 42
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &862078897
 GameObject:
@@ -17329,7 +17329,7 @@ GameObject:
   m_Component:
   - component: {fileID: 894199667}
   - component: {fileID: 894199668}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (33)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17485,7 +17485,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 34
+  m_RootOrder: 35
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &903423097
 GameObject:
@@ -17737,7 +17737,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 11
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &917824990
 GameObject:
@@ -18157,7 +18157,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 83
+  m_RootOrder: 84
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &927590927
 GameObject:
@@ -18913,7 +18913,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 78
+  m_RootOrder: 79
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &962406599
 GameObject:
@@ -19849,7 +19849,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1022450521}
   - component: {fileID: 1022450522}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (38)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19933,7 +19933,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1028903343}
   - component: {fileID: 1028903344}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (37)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20213,7 +20213,7 @@ Transform:
   - {fileID: 560095001}
   - {fileID: 1682350021}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1037221465
 GameObject:
@@ -20381,7 +20381,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 68
+  m_RootOrder: 69
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1038202517
 GameObject:
@@ -20897,7 +20897,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1069982784}
   - component: {fileID: 1069982785}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (29)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21305,7 +21305,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 59
+  m_RootOrder: 60
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1077255846
 GameObject:
@@ -21641,7 +21641,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 29
+  m_RootOrder: 30
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1086488811
 GameObject:
@@ -22061,7 +22061,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 33
+  m_RootOrder: 34
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1103126704
 GameObject:
@@ -22409,7 +22409,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1118549588}
   - component: {fileID: 1118549589}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22985,7 +22985,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 96
+  m_RootOrder: 97
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1149646979
 GameObject:
@@ -23405,7 +23405,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 25
+  m_RootOrder: 26
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1171521736
 GameObject:
@@ -23585,7 +23585,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1174150333}
   - component: {fileID: 1174150334}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (39)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24089,7 +24089,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1191320771}
   - component: {fileID: 1191320772}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24845,7 +24845,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1250447860}
   - component: {fileID: 1250447861}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25169,7 +25169,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 80
+  m_RootOrder: 81
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1285587309
 GameObject:
@@ -25337,7 +25337,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 20
+  m_RootOrder: 21
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1303036177
 GameObject:
@@ -26009,7 +26009,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 67
+  m_RootOrder: 68
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1354173616
 GameObject:
@@ -26095,6 +26095,83 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1001 &1367848509
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7427464391822045033, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_Name
+      value: Mina_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045040, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_SortingLayer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045040, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -392611769
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8249
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8249
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8249
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.9339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.1339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
 --- !u!1 &1368118647
 GameObject:
   m_ObjectHideFlags: 0
@@ -26261,7 +26338,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 16
+  m_RootOrder: 17
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1376277991
 GameObject:
@@ -26765,7 +26842,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 75
+  m_RootOrder: 76
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1401709509
 GameObject:
@@ -26945,7 +27022,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1414620104}
   - component: {fileID: 1414620105}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27101,7 +27178,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 52
+  m_RootOrder: 53
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1416195919
 GameObject:
@@ -27773,7 +27850,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 72
+  m_RootOrder: 73
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1437078531
 GameObject:
@@ -27941,7 +28018,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 70
+  m_RootOrder: 71
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1442143758
 GameObject:
@@ -28193,7 +28270,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 51
+  m_RootOrder: 52
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1457725046
 GameObject:
@@ -28529,7 +28606,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 91
+  m_RootOrder: 92
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1476405436
 GameObject:
@@ -28613,7 +28690,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 13
+  m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1476882145
 GameObject:
@@ -28793,7 +28870,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1485573871}
   - component: {fileID: 1485573870}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Walkway
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28879,7 +28956,7 @@ Transform:
   - {fileID: 1022450521}
   - {fileID: 1174150333}
   m_Father: {fileID: 0}
-  m_RootOrder: 2
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1491536163
 GameObject:
@@ -29467,7 +29544,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 56
+  m_RootOrder: 57
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1539657148
 GameObject:
@@ -29551,7 +29628,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1542545674
 GameObject:
@@ -29805,6 +29882,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!4 &1565214869 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7427464391822045041, guid: 040027d22ca475f48b2bc984e5cf0088, type: 3}
+  m_PrefabInstance: {fileID: 1367848509}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1569081141
 GameObject:
   m_ObjectHideFlags: 0
@@ -29815,7 +29897,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1569081142}
   - component: {fileID: 1569081143}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30643,7 +30725,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 22
+  m_RootOrder: 23
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1648342497
 GameObject:
@@ -31063,7 +31145,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 18
+  m_RootOrder: 19
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1671955278
 GameObject:
@@ -31651,7 +31733,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 49
+  m_RootOrder: 50
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1701599282
 GameObject:
@@ -31987,7 +32069,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 55
+  m_RootOrder: 56
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1744499791
 GameObject:
@@ -32155,7 +32237,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 38
+  m_RootOrder: 39
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1747000355
 GameObject:
@@ -32239,7 +32321,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 35
+  m_RootOrder: 36
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1756584357
 GameObject:
@@ -32491,7 +32573,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 19
+  m_RootOrder: 20
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1760150684
 GameObject:
@@ -32659,7 +32741,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 31
+  m_RootOrder: 32
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1770720246
 GameObject:
@@ -32923,7 +33005,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1776757127}
   - component: {fileID: 1776757128}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (30)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33175,7 +33257,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1785922471}
   - component: {fileID: 1785922472}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (20)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33583,7 +33665,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 36
+  m_RootOrder: 37
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1817198938
 GameObject:
@@ -33610,7 +33692,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1817198938}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -68.40598, y: -5.284032, z: -1.9659165}
+  m_LocalPosition: {x: -68.97, y: -5.61, z: -1.9659165}
   m_LocalScale: {x: 1.9281, y: 1.9281, z: 1.9281}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33835,7 +33917,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 82
+  m_RootOrder: 83
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1825690708
 GameObject:
@@ -33919,7 +34001,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 61
+  m_RootOrder: 62
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1833812600
 GameObject:
@@ -34003,7 +34085,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 30
+  m_RootOrder: 31
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1837054142
 GameObject:
@@ -34087,7 +34169,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 46
+  m_RootOrder: 47
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1838568392
 GameObject:
@@ -34435,7 +34517,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1881440448}
   - component: {fileID: 1881440449}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (25)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34591,7 +34673,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 87
+  m_RootOrder: 88
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1886635142
 GameObject:
@@ -34843,7 +34925,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 39
+  m_RootOrder: 40
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1894485596
 GameObject:
@@ -35186,7 +35268,7 @@ Transform:
   - {fileID: 943945287}
   - {fileID: 667243972}
   m_Father: {fileID: 0}
-  m_RootOrder: 1
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1905407691
 GameObject:
@@ -35270,7 +35352,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 58
+  m_RootOrder: 59
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1911557026
 GameObject:
@@ -35354,7 +35436,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1912253124
 GameObject:
@@ -35690,7 +35772,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 84
+  m_RootOrder: 85
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1925660637
 GameObject:
@@ -35786,7 +35868,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1931347472}
   - component: {fileID: 1931347473}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (19)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36026,7 +36108,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 73
+  m_RootOrder: 74
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1939549391
 GameObject:
@@ -36194,7 +36276,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 90
+  m_RootOrder: 91
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1952418177
 GameObject:
@@ -36362,7 +36444,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 47
+  m_RootOrder: 48
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1971567854
 GameObject:
@@ -36794,7 +36876,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2006815005}
   - component: {fileID: 2006815006}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (31)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37286,7 +37368,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 60
+  m_RootOrder: 61
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2020493180
 GameObject:
@@ -37538,7 +37620,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 95
+  m_RootOrder: 96
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2028232570
 GameObject:
@@ -37550,7 +37632,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2028232571}
   - component: {fileID: 2028232572}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37970,7 +38052,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2060006534}
   - component: {fileID: 2060006535}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (26)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38294,7 +38376,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2081528799
 GameObject:
@@ -38306,7 +38388,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2081528800}
   - component: {fileID: 2081528801}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38390,7 +38472,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2087577019}
   - component: {fileID: 2087577020}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38642,7 +38724,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2093085407}
   - component: {fileID: 2093085408}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39386,7 +39468,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 23
+  m_RootOrder: 24
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2130604137
 GameObject:
@@ -39482,7 +39564,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2146217299}
   - component: {fileID: 2146217300}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (16)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39566,7 +39648,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2147162815}
   - component: {fileID: 2147162816}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Stone Walkway (21)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
